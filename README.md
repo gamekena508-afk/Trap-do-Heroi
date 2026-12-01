@@ -1,3 +1,6 @@
+<!-- INÍCIO: DIREÇÃO NARRATIVA V4 -->
+> **Planejamento vigente (não confundir com gameplay existente):** [Bíblia de Lore V4](docs/LORE_COMPLETA_V4.md) · [Matriz de sagas, inimigos e chefes](docs/MATRIZ_SAGAS_INIMIGOS_V1.md) · [Combate em trio e troca de personagem](docs/SISTEMA_COMBATE_TRIO_E_TROCA_V1.md). Os nove são a **primeira leva** de companheiros; o mundo e o elenco poderão expandir. Rubro + até dois aliados no campo, com futura troca de controle entre os três. A V3 é histórica e não define mais o limite do elenco nem o design de Braska.
+
 # Trap do Herói
 
 **Direção atual:** [visão oficial](docs/VISAO_DO_JOGO.md) · [plano completo](docs/PLANO_DE_DIRECAO.md) · [roadmap](docs/ROADMAP_E_STATUS.md). Registros herdados abaixo ainda não revalidados.

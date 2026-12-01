@@ -1,3 +1,5 @@
+> **HISTÓRICO SUPERADO PELA V4:** [LORE_COMPLETA_V4.md](LORE_COMPLETA_V4.md). A V3 contém conceitos anteriores, incluindo limite vitalício de nove e Braska como ogra. Não reutilizar esses conceitos onde conflitam com a V4. Manter este arquivo somente como registro de decisões anteriores.
+
 # Trap do Herói — Bíblia de Lore V3 (rascunho)
 
 **Estado: narrativa em construção; não representa gameplay implementado.**
