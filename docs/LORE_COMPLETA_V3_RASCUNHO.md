@@ -7,6 +7,7 @@
 - Rubro é **acolhido por Vila Carvalho** como forasteiro, e ganha fama só **depois de batalhas e de vencer um chefe**.
 - Um cavaleiro, futuro aliado, luta **ao lado de Rubro**. Após a batalha o convida a uma missão; participa **temporariamente** da equipe. O protagonista conhece o grande reino **pela primeira vez** nessa viagem.
 - Há uma **princesa raptada**, um **Rei Demônio** e a lenda de que um herói virá.
+- **Cadência de apresentação:** preferir dois personagens masculinos antes de uma personagem feminina. Quando o elenco não permitir a proporção exata, intercalar de forma natural, evitando blocos seguidos do mesmo gênero e priorizando variedade de espécies, classes e arcos. A regra vale para apresentações importantes, não obriga recrutamentos automáticos.
 - O jogo terá **no máximo nove companheiros recrutáveis ao todo**, não nove elfas ou mulheres em sequência: cavaleiro, elfa ferreira, feiticeira, monstra (interpretação provisória de 'motra'), golem, homem-rato musculoso que luta no soco, homem-macaco com nunchaku, mulher-flor e homem-sapo gordo, espadachim mudo.
 - Cada personagem só pode ser conquistado **depois de concluir sua saga de apresentação**, frequentemente envolvendo um duelo ou conflito com Rubro.
 - Rubro + no máximo **dois aliados ativos**; os convidados de missão também ocupam uma vaga.
@@ -147,6 +148,14 @@ A ordem abaixo é **de elenco**, não de entrada sequencial. Rubro não conta. A
 
 **Elfa arqueira, elfa maga, elfa sombria, matriarca, anões, orcs etc.** continuam existindo no mundo como NPCs, chefes, facções ou personagens importantes; não aumentam automaticamente a lista dos nove recrutáveis. Os assets de elfa, elfa maga e maga de fogo já estão no projeto, mas precisam de verificação de uso e atribuição; não inventar que estão jogáveis.
 
+## V. ORDEM SUGERIDA DE ENCONTROS (CADÊNCIA DOIS HOMENS / UMA MULHER)
+
+**Regra editorial:** tentar M + M + F. Com o elenco atual, existem **quatro personagens femininas** (Faelynn, Mira, Braska, Flora), **quatro masculinos humanos/demihumanos** (Kael, Gorô, Rokk, Banru) e **um golem de apresentação masculina** (Rûm, sem afirmar sexo biológico). Portanto são 5 apresentações masculinas e 4 femininas entre os nove companheiros, e não há homens suficientes para repetir 2M/1F literalmente em todas as rodadas.
+
+**Distribuição equilibrada e aprovada como proposta:** **M – M – F – M – F – M – F – M – F.** Não haverá duas companheiras consecutivas. O Rubro, que é protagonista, não entra na contagem de nove, mas sua presença ajuda a estabelecer o protagonismo masculino na abertura. Kael é apresentado cedo como aliado temporário e só é recrutado definitivamente mais tarde; **a cadência controla encontros narrativos, não necessariamente a ordem dos recrutamentos**.
+
+**Nunca distorcer personagens para bater uma fórmula:** elenco, classes e identidade são prioritários; se uma missão exigir mudar a ordem, compensar naturalmente na saga seguinte, sem empilhar as personagens femininas no final da aventura.
+
 ## V. ORDEM SUGERIDA DE ENCONTROS (SEM SEQUÊNCIA DE GAROTAS)
 1. Rubro — o forasteiro de Carvalho, protagonista.
 2. Kael — cavaleiro, convidado temporário.
@@ -159,6 +168,8 @@ A ordem abaixo é **de elenco**, não de entrada sequencial. Rubro não conta. A
 9. Banru — macaco das artes marciais.
 10. Flora — mulher-flor.
 11. Kael — saga final concluída, passa a ser o NONO membro permanente, não um décimo.
+
+A cadência acima se aplica à **primeira apresentação de cada futuro companheiro**; NPCs, rivais, chefes e moradores podem surgir entre as sagas sem consumir uma vaga. Uma saga feminina não precisa começar assim que a personagem aparece: pode ter introdução, retorno e conclusão em capítulos diferentes.
 
 Introduções podem ocorrer cedo, mas **recrutamento só no encerramento de cada saga**. Não concentrar todas as mulheres numa sequência longa de capítulos; intercalar encontros, missões, chefes, capitais e eventos de convivência.
 
@@ -175,7 +186,7 @@ Cada companheiro exige:
 Convidado temporário tem estado próprio e não é recrutado definitivo. Nenhum NPC de vila desaparece porque ficou fora da equipe. Cada aliado deve ter uma única instância física no mundo, sem cópia no lugar de origem enquanto viaja.
 
 ## VII. ESTILO DE RPG
-- Rubro + até dois companheiros; nove recrutáveis ao todo.
+- Rubro + até dois companheiros; nove recrutáveis ao todo. Na apresentação dos nove: preferir dois masculinos para uma feminina, flexibilizando para a distribuição real de cinco masculinos (incluindo golem de apresentação masculina) e quatro femininas sem sequências repetitivas.
 - Classes com jogabilidade diferente: espada/escudo, lâmina silenciosa, punhos, martelo/forja, golem/tanque, nunchaku, magia, força monstruosa, flores/cura.
 - Técnicas combinadas: Rubro+Kael, Rokk+Banru, Faelynn+Rûm, Mira+Flora etc.; liberar por vínculos e progresso.
 - Cenários feitos à mão para encontros, masmorras e chefes; procedural só para conectar e diversificar exploração.
