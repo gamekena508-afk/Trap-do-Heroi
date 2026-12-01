@@ -1,0 +1,191 @@
+{
+	"casos": {
+		"combo": {
+			"golpes_distintos": [
+				"Golpe_A",
+				"Golpe_B",
+				"Golpe_C"
+			],
+			"janela_combo_s": 0.55,
+			"quantidade": 3
+		},
+		"eixo_frontal": {
+			"alinhamento": 1.0,
+			"dano_atras": 0.0,
+			"dano_na_frente": 9.0,
+			"frente_apos_girar_para_menos_z": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"frente_com_rotacao_zero": [
+				0.0,
+				0.0,
+				1.0
+			]
+		},
+		"esquiva": {
+			"120": {
+				"distancia_total": 4.388,
+				"estados": [
+					"Rolar",
+					"Locomocao"
+				],
+				"quadros_invulneravel": 46
+			},
+			"30": {
+				"distancia_total": 4.655,
+				"estados": [
+					"Rolar",
+					"Locomocao"
+				],
+				"quadros_invulneravel": 11
+			},
+			"60": {
+				"distancia_total": 4.477,
+				"estados": [
+					"Rolar",
+					"Locomocao"
+				],
+				"quadros_invulneravel": 23
+			},
+			"erro_relativo_distancia": 0.0573,
+			"parado": {
+				"distancia": 4.37,
+				"estado": "Recuar"
+			}
+		},
+		"esquiva_no_ar_bloqueada": {
+			"bloqueada": true,
+			"estado_antes": "Pulo",
+			"estado_depois": "Pulo"
+		},
+		"input_zero": {
+			"blend_final": 1.239,
+			"estado_final": "Locomocao",
+			"metros_ate_parar": 0.447,
+			"segundos_ate_parar": 0.183
+		},
+		"oito_direcoes": {
+			"diagonal_vs_cardinal": 0.0,
+			"direita": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"esquerda": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"frente": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"frente_dir": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"frente_esq": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"tras": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"tras_dir": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			},
+			"tras_esq": {
+				"alinhamento": 1.0,
+				"desvio_y": 0.001,
+				"distancia": 5.287,
+				"estado_final": "Locomocao",
+				"no_chao_no_inicio": true,
+				"y_final": 0.001,
+				"y_inicial": 0.0
+			}
+		},
+		"paridade_fps": {
+			"120": 5.263,
+			"30": 5.333,
+			"60": 5.287,
+			"erro_relativo": 0.0131
+		},
+		"pulo": {
+			"altura_apice": 1.184,
+			"pulo_duplo_bloqueado": true,
+			"sequencia_estados": [
+				"Pulo",
+				"Ar",
+				"Pouso",
+				"Locomocao"
+			],
+			"usou_idle_no_ar": false,
+			"voltou_ao_chao": true
+		},
+		"sem_tpose": {
+			"arvore_foi_desligada": false,
+			"escalas_de_tempo_vistas": [
+				1.0,
+				0.0
+			],
+			"hitstop_aconteceu": true,
+			"quadros_em_pose_de_descanso": 0,
+			"quadros_medidos": 110
+		},
+		"spam": {
+			"estado_final": "Locomocao",
+			"estados_visitados": [
+				"Locomocao",
+				"Rolar",
+				"Golpe_A",
+				"Recuar"
+			],
+			"vivo": true,
+			"y_max": 0.001,
+			"y_min": -0.018
+		}
+	},
+	"falhas": [],
+	"operation": "hero_locomotion_gauntlet",
+	"runtime": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64",
+	"schema_version": 1,
+	"status": "PASS",
+	"timestamp": "2026-08-28T22:33:19"
+}

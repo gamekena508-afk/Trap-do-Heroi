@@ -1,0 +1,28 @@
+{
+	"existing_loop": {
+		"enemy_rigs": true,
+		"pickup": true,
+		"save_load": true
+	},
+	"input_contract": {
+		"esquivar_action": true,
+		"pular_action": true
+	},
+	"movement": {
+		"dodge_active": true,
+		"jump_active": true
+	},
+	"npc_animation": {
+		"humanoid_total": 4,
+		"humanoid_with_skeleton_and_animation": 4
+	},
+	"operation": "hero_controls_npc_runtime_postcheck",
+	"renderer": "official Godot 4.7 compatibility",
+	"runtime": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64",
+	"schema_version": 1,
+	"status": "PASS",
+	"timestamp": "2026-08-28T22:34:56",
+	"warnings": [
+		"Audio ObjectDB leak remains a known partial issue; see existing audio_shutdown_probe.json"
+	]
+}

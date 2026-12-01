@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arvore_jovem.glb",
+  "saida": "tools/neural_staging/preparado/arvore_jovem.glb",
+  "orcamento_faces": 4000,
+  "lado_textura": 512,
+  "altura_alvo_m": 2.4,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 260716,
+    "faces": 500000,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 13980072
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 5428,
+    "faces": 4000,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 455108
+  },
+  "reducao_faces_pct": 99.2,
+  "reducao_bytes_pct": 96.74
+}

@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/aljava.glb",
+  "saida": "tools/neural_staging/preparado/aljava.glb",
+  "orcamento_faces": 1200,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.55,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 288957,
+    "faces": 499873,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 17006008,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 11211,
+    "faces": 3155,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 419400,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.37,
+  "reducao_bytes_pct": 97.53
+}

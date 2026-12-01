@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arvore_copada.glb",
+  "saida": "tools/neural_staging/preparado/arvore_copada.glb",
+  "orcamento_faces": 2500,
+  "lado_textura": 512,
+  "altura_alvo_m": 4.2,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 346232,
+    "faces": 499975,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 20276204
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 25692,
+    "faces": 3472,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 476560
+  },
+  "reducao_faces_pct": 99.31,
+  "reducao_bytes_pct": 97.65
+}

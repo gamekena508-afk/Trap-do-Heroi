@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "run_id": "m2m-dragao-jovem-20260825T0912-01",
+  "status": "succeeded_with_warning",
+  "started_at": "2026-08-25T08:45:00-03:00",
+  "finished_at": "2026-08-25T12:15:07.674Z",
+  "actor": "Codex",
+  "operation": "rig_and_integrate_enemy_dragon",
+  "provider": "Mesh2Motion local",
+  "model": "Dragon skeleton template",
+  "model_revision": "Mesh2Motion commit 118791c930e2b7be48231b3b33ee87328916ca06",
+  "runtime": {
+    "mesh2motion": "Chromium 150.0.7871.46 via CDP",
+    "blender": "/usr/bin/blender 5.1.2",
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 4.7.stable.official.5b4e0cb0f"
+  },
+  "parameters": {
+    "input": "dragao_jovem.glb",
+    "skeleton": "dragon",
+    "animations": [
+      "Fly Flap",
+      "Fly Glide",
+      "Idle",
+      "Rest Pose",
+      "Walk"
+    ],
+    "export_format": "GLB"
+  },
+  "input_artifact": {
+    "path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/dragao_jovem/dragao_jovem.glb",
+    "bytes": 23567316,
+    "sha256": "6b560401f0b0e5016b8192a73ccbc038c30ffb244adc20d8c4e0e9eafafd4aba"
+  },
+  "output_artifact": {
+    "staging_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/dragao-jovem-mesh2motion/exported-model.glb",
+    "promoted_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/dragao_jovem/dragao_jovem_rigged.glb",
+    "bytes": 32614264,
+    "sha256": "f637be3549e89d22854d73f933019055aabf75b3bc80b3216573ef6635ed6e50"
+  },
+  "blender_validation": {
+    "record": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/blender_dragao_jovem_audit.json",
+    "exit_code": 0,
+    "armatures": 1,
+    "bones": 99,
+    "skinned_meshes": 1,
+    "actions": [
+      "Fly_Flap",
+      "Fly_Glide",
+      "Idle",
+      "Rest_Pose",
+      "Walk"
+    ],
+    "non_zero_deformation": [
+      "Fly_Flap",
+      "Fly_Glide",
+      "Idle",
+      "Walk"
+    ],
+    "static_action": "Rest_Pose"
+  },
+  "godot_validation": {
+    "import_command": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "import_exit_code": 0,
+    "runtime_command": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3",
+    "runtime_exit_code": 0,
+    "dragon_animation_player": true,
+    "dragon_skeleton": true,
+    "dragon_clips": true,
+    "goblin_clips": true,
+    "cavaleiro_clips": true,
+    "enemy_defeated": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_enemy_rigs_dragon_postdocs.log",
+    "import_log_sha256": "dab2fd023ec37b7a7893227c3aa98dd7276803a31e9af08f6600579867294423",
+    "runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_enemy_rigs_dragon_postdocs.log",
+    "runtime_log_sha256": "548a1e859248af6bb66765e7af89ed1cfd26e88c6eb57ef008c202d13ee9c4e2"
+  },
+  "warnings": [
+    "Rest_Pose has no vertex delta by design",
+    "Godot postdocs run reports two ObjectDB instances at shutdown; audio lifecycle remains PARTIAL",
+    "AAA visual quality is NOT VERIFIED"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

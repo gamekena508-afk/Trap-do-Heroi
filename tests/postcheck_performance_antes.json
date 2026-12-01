@@ -1,0 +1,65 @@
+{
+	"ambiente": {
+		"adaptador": "AMD Radeon Graphics (radeonsi, renoir, ACO, DRM 3.64, 7.1.2-2-cachyos)",
+		"cpu": "AMD Ryzen 7 5700G with Radeon Graphics",
+		"display": ":1",
+		"driver": "4.6 (Core Profile) Mesa 26.1.3-arch3.1",
+		"fabricante": "AMD",
+		"renderizador": "mobile",
+		"resolucao": [
+			2061.0,
+			1080.0
+		],
+		"servidor_de_video": "X11",
+		"threads": 16
+	},
+	"cenas": {
+		"floresta": {
+			"cpu_ms_medio": 57.375,
+			"draw_calls_medio": 3123.0,
+			"fps_1_por_cento_baixo": 6.0,
+			"fps_medio": 53.51,
+			"fps_minimo": 6.0,
+			"gpu_ms_medio": 12.902,
+			"memoria_mb": 90.21,
+			"objetos_na_cena": 2006,
+			"quadros_amostrados": 495,
+			"tempo_carregamento_s": 1.89,
+			"triangulos_medio": 738336.3,
+			"vram_mb": 369.8
+		},
+		"floresta_com_horda": {
+			"cpu_ms_medio": 135.317,
+			"custo_ms_por_inimigo": 0.74,
+			"draw_calls_medio": 3384.1,
+			"fps_1_por_cento_baixo": 14.0,
+			"fps_medio": 27.43,
+			"fps_minimo": 14.0,
+			"gpu_ms_medio": 29.744,
+			"inimigos_animados": 24,
+			"memoria_mb": 130.26,
+			"objetos_na_cena": 2373,
+			"quadros_amostrados": 158,
+			"tempo_carregamento_s": 0.0,
+			"triangulos_medio": 5142841.7,
+			"vram_mb": 751.36
+		},
+		"vila": {
+			"cpu_ms_medio": 31.031,
+			"draw_calls_medio": 1665.0,
+			"fps_1_por_cento_baixo": 38.0,
+			"fps_medio": 62.38,
+			"fps_minimo": 38.0,
+			"gpu_ms_medio": 10.119,
+			"memoria_mb": 87.05,
+			"objetos_na_cena": 2006,
+			"quadros_amostrados": 522,
+			"tempo_carregamento_s": 2.19,
+			"triangulos_medio": 684465.0,
+			"vram_mb": 368.38
+		}
+	},
+	"operation": "performance_benchmark",
+	"schema_version": 1,
+	"timestamp": "2026-08-26T10:59:36"
+}

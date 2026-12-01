@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "run_id": "postcheck-enemy-rigs-20260825T0915-01",
+  "status": "passed_with_warning",
+  "finished_at": "2026-08-25T12:16:17.814Z",
+  "actor": "Codex",
+  "role": "technical runtime/integration validator",
+  "goal_id": "01a0381b-3001-7fe2-9eaf-4c2cef05d649",
+  "commands": {
+    "import": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "runtime": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3"
+  },
+  "exit_codes": {
+    "import": 0,
+    "runtime": 0
+  },
+  "observed": {
+    "hero_rig": true,
+    "goblin_rig": true,
+    "cavaleiro_rig": true,
+    "dragon_young_rig": true,
+    "enemy_defeated": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true
+  },
+  "artifacts": {
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_enemy_rigs_final.log",
+    "import_log_sha256": "dab2fd023ec37b7a7893227c3aa98dd7276803a31e9af08f6600579867294423",
+    "runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_enemy_rigs_final.log",
+    "runtime_log_sha256": "548a1e859248af6bb66765e7af89ed1cfd26e88c6eb57ef008c202d13ee9c4e2",
+    "dragon_run_record": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/mesh2motion_dragao_jovem_run.json"
+  },
+  "warnings": [
+    "2 ObjectDB instances leaked at shutdown in the final headless run; audio cleanup remains PARTIAL",
+    "AAA visual quality remains NOT VERIFIED",
+    "ancient-dragon Mesh2Motion export remains NOT VERIFIED after two GPU-readback hangs"
+  ]
+}

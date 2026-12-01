@@ -1,0 +1,45 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.6 (Core Profile) Mesa 26.1.3-arch3.1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 22.1.6, 256 bits)
+
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_01_menu_inicial.png
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_02_hud.png
+[autoplay] npc rig: tipo=guarda skeleton=true animation_player=true
+[autoplay] npc rig: tipo=mercador skeleton=true animation_player=true
+[autoplay] npc rig: tipo=ferreiro skeleton=true animation_player=true
+[autoplay] npc rig: tipo=aldeao skeleton=true animation_player=true
+[autoplay] npc animation coverage: 4/4
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_03_vila.png
+[autoplay] jump state: pulando=true gravidade=4.8 y=0.78084468841553 y_inicial=0.00013671442866 no_chao=false
+[autoplay] jump active: true
+[autoplay] dodge active: true
+[autoplay] rig: animation_player=true clips=true hand_attachment=true upright=true
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_04_vila_orbita.png
+[autoplay] heroi na vila: true
+[diag] mesh grande: @MeshInstance3D@110 aabb=(120.0, 0.0, 120.0)
+[diag] mesh grande: @MeshInstance3D@113 aabb=(15.0, 0.12, 15.0)
+[diag] mesh grande: @MeshInstance3D@114 aabb=(4.2, 0.08, 18.0)
+[diag] mesh grande: @MeshInstance3D@166 aabb=(5.334553, 2.6, 5.42746)
+[diag] mesh grande: @MeshInstance3D@167 aabb=(6.172297, 1.6, 6.265202)
+[diag] mesh grande: @MeshInstance3D@187 aabb=(5.817904, 1.6, 5.472397)
+[autoplay] na floresta: floresta
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_05_floresta.png
+[autoplay] enemy rig: variant=goblin animation_player=true skeleton=true clips=true upright=true
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_06_combate.png
+[autoplay] inimigo morto: true
+[autoplay] enemy rig: variant=cavaleiro_trevas animation_player=true skeleton=true clips=true upright=true
+[autoplay] enemy rig: variant=dragao_jovem animation_player=true skeleton=true clips=true upright=true
+[autoplay] enemy rig: variant=vharkul animation_player=true skeleton=true clips=true upright=true
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_boss_vharkul.png
+[autoplay] pickup GLB staged: true
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_07_pickup.png
+[autoplay] pickup collected: true
+[autoplay] level up: 1 -> 3
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_08_ui_inventario.png
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_09_try_again.png
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_10_ui_try_again.png
+[autoplay] save/load OK: true | nivel=3 ouro=36
+[autoplay] LOOP COMPLETO VALIDADO
+[autoplay] postcheck: /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/postcheck_controls_npc.json
+[autoplay] audio shutdown requested: true | drain_frames=3

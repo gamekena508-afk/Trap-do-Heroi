@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "run_id": "blender-cavaleiro-20260825T083400-03",
+  "status": "succeeded",
+  "command": "/usr/bin/blender -b --python-expr <disposable GLB audit>",
+  "exit_code": 0,
+  "runtime": "/usr/bin/blender 5.1.2",
+  "input": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/tests/staging/cavaleiro-mesh2motion/exported-model.glb",
+  "armatures": 1,
+  "bone_count": 66,
+  "meshes": 2,
+  "skinned_meshes": ["Mesh_0"],
+  "actions": {
+    "Death_A": {"key_min": 1.0, "key_max": 108.0, "vertex_delta": 321814.933685},
+    "Hit_Knockback": {"key_min": 0.0, "key_max": 20.0, "vertex_delta": 400254.389019},
+    "Idle_A": {"key_min": 0.0, "key_max": 75.0, "vertex_delta": 1925.82146},
+    "Sword_Attack": {"key_min": 0.0, "key_max": 46.0, "vertex_delta": 386008.505209},
+    "Walk": {"key_min": 0.0, "key_max": 40.0, "vertex_delta": 295900.011296}
+  }
+}

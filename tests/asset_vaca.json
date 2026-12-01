@@ -1,0 +1,71 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "assets/modelos/vaca/vaca.glb",
+  "saida": "tools/meshy_staging/preparado/vaca_rig.glb",
+  "orcamento_faces": 9000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 0.0,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 123180,
+    "faces": 224806,
+    "texturas": {
+      "Image_0": [
+        2048,
+        2048
+      ],
+      "Image_1": [
+        2048,
+        2048
+      ],
+      "Image_2": [
+        2048,
+        2048
+      ],
+      "Image_3": [
+        2048,
+        2048
+      ]
+    },
+    "bytes": 11135876,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 8883,
+    "faces": 9000,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ],
+      "Image_2": [
+        1024,
+        1024
+      ],
+      "Image_3": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 571292,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 96.0,
+  "reducao_bytes_pct": 94.87
+}

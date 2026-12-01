@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/banco_madeira.glb",
+  "saida": "tools/neural_staging/preparado/banco_madeira.glb",
+  "orcamento_faces": 900,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.9,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 276220,
+    "faces": 499760,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15486232,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 5560,
+    "faces": 1658,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 238316,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.67,
+  "reducao_bytes_pct": 98.46
+}

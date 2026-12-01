@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "run_id": "blender-audit-dragao-anciao-20260825T1024-01",
+  "status": "succeeded_with_warning",
+  "finished_at": "2026-08-25T10:24:00-03:00",
+  "actor": "Codex",
+  "operation": "audit_rigged_glb_in_blender",
+  "provider": "BlenderMCP",
+  "model": "Blender 5.1.2",
+  "runtime": {
+    "blender": "/usr/bin/blender 5.1.2",
+    "device": "unavailable: audit log does not expose GPU details"
+  },
+  "input_artifact": {
+    "path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/dragao-anciao-mesh2motion-decimado/exported-model.glb",
+    "bytes": 9048848,
+    "sha256": "a883a42d074d0f08dd0ef38f0022d2079f7c935f1aedc18afae39f3b749f3af7"
+  },
+  "scene": {
+    "armatures": 1,
+    "bones": 99,
+    "meshes": [
+      {"name": "Mesh_0", "vertices": 93522, "polygons": 136168},
+      {"name": "Icosphere", "vertices": 42, "polygons": 80}
+    ],
+    "skinned_meshes": ["Mesh_0"]
+  },
+  "actions": {
+    "Fly_Flap": {"frame_start": 1.0, "frame_end": 18.0, "max_vertex_delta": 0.048955054783902156, "non_zero": true},
+    "Fly_Glide": {"frame_start": 1.0, "frame_end": 48.0, "max_vertex_delta": 0.048955054783902156, "non_zero": true},
+    "Idle": {"frame_start": 1.0, "frame_end": 48.0, "max_vertex_delta": 0.048955054783902156, "non_zero": true},
+    "Rest_Pose": {"frame_start": 1.0, "frame_end": 5.0, "max_vertex_delta": 0.45382885153006847, "non_zero": true},
+    "Walk": {"frame_start": 1.0, "frame_end": 32.0, "max_vertex_delta": 0.048955054783902156, "non_zero": true}
+  },
+  "source_preservation": {
+    "original_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/dragao_anciao/dragao_anciao.glb",
+    "original_bytes": 28853756,
+    "original_sha256": "7085e63c38f1bdb16bd2a709e15ce4f845105b7e667e543b8b3ed0f61d5dfa7f",
+    "original_overwritten": false,
+    "decimated_staging_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/dragao-anciao-decimado/dragao_anciao_decimado_clean.glb",
+    "decimated_staging_bytes": 11383596,
+    "decimated_staging_sha256": "af6b1a5057fb41fba45ba7f478b6d22b01f27a2e9598e68bf305b1922de8eee1"
+  },
+  "evidence_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/blender_dragao_anciao_decimado_audit.log",
+  "warnings": [
+    "The BlenderMCP log does not expose GPU resource details",
+    "AAA visual quality is NOT VERIFIED by this technical audit"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

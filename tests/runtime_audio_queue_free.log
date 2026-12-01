@@ -1,0 +1,415 @@
+WorkerThreadPool: 16 threads, 4 max low-priority.
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 3472268009
+EDITOR API HASH: 2212757246
+SceneTreeFTI: traversal method DEFAULT
+Loading resource: res://scripts/autoload/event_bus.gd remapped: res://scripts/autoload/event_bus.gd
+Completed load for: 'res://scripts/autoload/event_bus.gd' remapped 'res://scripts/autoload/event_bus.gd' at thread -1
+Loading resource: res://scripts/autoload/item_db.gd remapped: res://scripts/autoload/item_db.gd
+Completed load for: 'res://scripts/autoload/item_db.gd' remapped 'res://scripts/autoload/item_db.gd' at thread -1
+Loading resource: res://scripts/autoload/inventory_manager.gd remapped: res://scripts/autoload/inventory_manager.gd
+Completed load for: 'res://scripts/autoload/inventory_manager.gd' remapped 'res://scripts/autoload/inventory_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/enemy_db.gd remapped: res://scripts/autoload/enemy_db.gd
+Completed load for: 'res://scripts/autoload/enemy_db.gd' remapped 'res://scripts/autoload/enemy_db.gd' at thread -1
+Loading resource: res://scripts/autoload/save_manager.gd remapped: res://scripts/autoload/save_manager.gd
+Completed load for: 'res://scripts/autoload/save_manager.gd' remapped 'res://scripts/autoload/save_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/ui_manager.gd remapped: res://scripts/autoload/ui_manager.gd
+Completed load for: 'res://scripts/autoload/ui_manager.gd' remapped 'res://scripts/autoload/ui_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/fx.gd remapped: res://scripts/autoload/fx.gd
+Completed load for: 'res://scripts/autoload/fx.gd' remapped 'res://scripts/autoload/fx.gd' at thread -1
+Loading resource: res://scripts/autoload/debug_shots.gd remapped: res://scripts/autoload/debug_shots.gd
+Completed load for: 'res://scripts/autoload/debug_shots.gd' remapped 'res://scripts/autoload/debug_shots.gd' at thread -1
+Loaded system CA certificates
+Loading resource: res://scenes/menu.tscn remapped: res://scenes/menu.tscn
+Loading resource: res://scripts/menu.gd remapped: res://scripts/menu.gd
+Completed load for: 'res://scripts/menu.gd' remapped 'res://scripts/menu.gd' at thread -1
+Completed load for: 'res://scenes/menu.tscn' remapped 'res://scenes/menu.tscn' at thread -1
+Loading resource: res://scripts/vila.gd remapped: res://scripts/vila.gd
+Completed load for: 'res://scripts/vila.gd' remapped 'res://scripts/vila.gd' at thread -1
+Loading resource: res://assets/referencias/logo.png remapped: res://assets/referencias/logo.png
+Loading resource: res://.godot/imported/logo.png-c71e3dc62e64fd211c3220790219c0a2.ctex remapped: res://.godot/imported/logo.png-c71e3dc62e64fd211c3220790219c0a2.ctex
+Completed load for: 'res://assets/referencias/logo.png' remapped 'res://assets/referencias/logo.png' at thread -1
+Loading resource: res://scenes/vila.tscn remapped: res://scenes/vila.tscn
+Completed load for: 'res://scenes/vila.tscn' remapped 'res://scenes/vila.tscn' at thread -1
+Loading resource: res://scripts/npc.gd remapped: res://scripts/npc.gd
+Completed load for: 'res://scripts/npc.gd' remapped 'res://scripts/npc.gd' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Loading resource: res://assets/modelos/aldeao/aldeao_0.jpg remapped: res://assets/modelos/aldeao/aldeao_0.jpg
+Loading resource: res://.godot/imported/aldeao_0.jpg-0888cfd76b4402228015765706c5a0a7.ctex remapped: res://.godot/imported/aldeao_0.jpg-0888cfd76b4402228015765706c5a0a7.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_0.jpg' remapped 'res://assets/modelos/aldeao/aldeao_0.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_1.jpg remapped: res://assets/modelos/aldeao/aldeao_1.jpg
+Loading resource: res://.godot/imported/aldeao_1.jpg-37a3629bc86b9fecadbc88b8d5c1b1e5.ctex remapped: res://.godot/imported/aldeao_1.jpg-37a3629bc86b9fecadbc88b8d5c1b1e5.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_1.jpg' remapped 'res://assets/modelos/aldeao/aldeao_1.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_3.jpg remapped: res://assets/modelos/aldeao/aldeao_3.jpg
+Loading resource: res://.godot/imported/aldeao_3.jpg-7be27348aa1bc2aab4903c9f17baea5b.ctex remapped: res://.godot/imported/aldeao_3.jpg-7be27348aa1bc2aab4903c9f17baea5b.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_3.jpg' remapped 'res://assets/modelos/aldeao/aldeao_3.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_2.jpg remapped: res://assets/modelos/aldeao/aldeao_2.jpg
+Loading resource: res://.godot/imported/aldeao_2.jpg-a56899bfe432006d553f60fde5165e0d.ctex remapped: res://.godot/imported/aldeao_2.jpg-a56899bfe432006d553f60fde5165e0d.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_2.jpg' remapped 'res://assets/modelos/aldeao/aldeao_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/anao/anao.glb remapped: res://assets/modelos/anao/anao.glb
+Loading resource: res://.godot/imported/anao.glb-1bfeedffe93eb368d88684315bbb86c8.scn remapped: res://.godot/imported/anao.glb-1bfeedffe93eb368d88684315bbb86c8.scn
+Loading resource: res://assets/modelos/anao/anao_0.jpg remapped: res://assets/modelos/anao/anao_0.jpg
+Loading resource: res://.godot/imported/anao_0.jpg-f388a29d22af2eef6d524bf42c7421f4.ctex remapped: res://.godot/imported/anao_0.jpg-f388a29d22af2eef6d524bf42c7421f4.ctex
+Completed load for: 'res://assets/modelos/anao/anao_0.jpg' remapped 'res://assets/modelos/anao/anao_0.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_1.jpg remapped: res://assets/modelos/anao/anao_1.jpg
+Loading resource: res://.godot/imported/anao_1.jpg-b27991fdb2e57920889512ace0be98fb.ctex remapped: res://.godot/imported/anao_1.jpg-b27991fdb2e57920889512ace0be98fb.ctex
+Completed load for: 'res://assets/modelos/anao/anao_1.jpg' remapped 'res://assets/modelos/anao/anao_1.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_3.jpg remapped: res://assets/modelos/anao/anao_3.jpg
+Loading resource: res://.godot/imported/anao_3.jpg-efd85cb185b3b8de90a4863a547509b4.ctex remapped: res://.godot/imported/anao_3.jpg-efd85cb185b3b8de90a4863a547509b4.ctex
+Completed load for: 'res://assets/modelos/anao/anao_3.jpg' remapped 'res://assets/modelos/anao/anao_3.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_2.jpg remapped: res://assets/modelos/anao/anao_2.jpg
+Loading resource: res://.godot/imported/anao_2.jpg-78cb43b387fbe781fd100e45e62511f2.ctex remapped: res://.godot/imported/anao_2.jpg-78cb43b387fbe781fd100e45e62511f2.ctex
+Completed load for: 'res://assets/modelos/anao/anao_2.jpg' remapped 'res://assets/modelos/anao/anao_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/anao/anao.glb' remapped 'res://assets/modelos/anao/anao.glb' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca.glb remapped: res://assets/modelos/vaca/vaca.glb
+Loading resource: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn remapped: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn
+Loading resource: res://assets/modelos/vaca/vaca_0.jpg remapped: res://assets/modelos/vaca/vaca_0.jpg
+Loading resource: res://.godot/imported/vaca_0.jpg-ca540a43d860fcac3c9f8271ba1bdc95.ctex remapped: res://.godot/imported/vaca_0.jpg-ca540a43d860fcac3c9f8271ba1bdc95.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_0.jpg' remapped 'res://assets/modelos/vaca/vaca_0.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_1.jpg remapped: res://assets/modelos/vaca/vaca_1.jpg
+Loading resource: res://.godot/imported/vaca_1.jpg-57faabcdceb3368fa761582bab6582ad.ctex remapped: res://.godot/imported/vaca_1.jpg-57faabcdceb3368fa761582bab6582ad.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_1.jpg' remapped 'res://assets/modelos/vaca/vaca_1.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_3.jpg remapped: res://assets/modelos/vaca/vaca_3.jpg
+Loading resource: res://.godot/imported/vaca_3.jpg-7997415556f7ea11842e18d816fb3318.ctex remapped: res://.godot/imported/vaca_3.jpg-7997415556f7ea11842e18d816fb3318.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_3.jpg' remapped 'res://assets/modelos/vaca/vaca_3.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_2.jpg remapped: res://assets/modelos/vaca/vaca_2.jpg
+Loading resource: res://.godot/imported/vaca_2.jpg-bbb85927500b11af724f6f9736e222bb.ctex remapped: res://.godot/imported/vaca_2.jpg-bbb85927500b11af724f6f9736e222bb.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_2.jpg' remapped 'res://assets/modelos/vaca/vaca_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/vaca/vaca.glb' remapped 'res://assets/modelos/vaca/vaca.glb' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca.glb remapped: res://assets/modelos/vaca/vaca.glb
+Loading resource: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn remapped: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn
+Completed load for: 'res://assets/modelos/vaca/vaca.glb' remapped 'res://assets/modelos/vaca/vaca.glb' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged.glb remapped: res://assets/modelos/heroi/heroi_rigged.glb
+Loading resource: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn remapped: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex remapped: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex remapped: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex remapped: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex remapped: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged.glb' remapped 'res://assets/modelos/heroi/heroi_rigged.glb' at thread -1
+Loading resource: res://scripts/ui/hud.gd remapped: res://scripts/ui/hud.gd
+Completed load for: 'res://scripts/ui/hud.gd' remapped 'res://scripts/ui/hud.gd' at thread -1
+[autoplay] rig: animation_player=true clips=true hand_attachment=true
+[autoplay] heroi na vila: true
+[diag] mesh grande: @MeshInstance3D@110 aabb=(120.0, 0.0, 120.0)
+[diag] mesh grande: @MeshInstance3D@113 aabb=(15.0, 0.12, 15.0)
+[diag] mesh grande: @MeshInstance3D@114 aabb=(4.2, 0.08, 18.0)
+[diag] mesh grande: @MeshInstance3D@166 aabb=(5.334553, 2.6, 5.42746)
+[diag] mesh grande: @MeshInstance3D@167 aabb=(6.172297, 1.6, 6.265202)
+[diag] mesh grande: @MeshInstance3D@187 aabb=(5.817904, 1.6, 5.472397)
+Loading resource: res://assets/modelos/arma/arma.glb remapped: res://assets/modelos/arma/arma.glb
+Loading resource: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn remapped: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn
+Loading resource: res://assets/modelos/arma/arma_0.jpg remapped: res://assets/modelos/arma/arma_0.jpg
+Loading resource: res://.godot/imported/arma_0.jpg-41c7ebdc5a2362120a94316ecb194341.ctex remapped: res://.godot/imported/arma_0.jpg-41c7ebdc5a2362120a94316ecb194341.ctex
+Completed load for: 'res://assets/modelos/arma/arma_0.jpg' remapped 'res://assets/modelos/arma/arma_0.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_1.jpg remapped: res://assets/modelos/arma/arma_1.jpg
+Loading resource: res://.godot/imported/arma_1.jpg-9e055166d5576fd69da07880f28180c4.ctex remapped: res://.godot/imported/arma_1.jpg-9e055166d5576fd69da07880f28180c4.ctex
+Completed load for: 'res://assets/modelos/arma/arma_1.jpg' remapped 'res://assets/modelos/arma/arma_1.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_3.jpg remapped: res://assets/modelos/arma/arma_3.jpg
+Loading resource: res://.godot/imported/arma_3.jpg-021ee03b9805fdfe43b9b6f6d8992509.ctex remapped: res://.godot/imported/arma_3.jpg-021ee03b9805fdfe43b9b6f6d8992509.ctex
+Completed load for: 'res://assets/modelos/arma/arma_3.jpg' remapped 'res://assets/modelos/arma/arma_3.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_2.jpg remapped: res://assets/modelos/arma/arma_2.jpg
+Loading resource: res://.godot/imported/arma_2.jpg-8b9f647a2bec4dffa6e5081122c8c01b.ctex remapped: res://.godot/imported/arma_2.jpg-8b9f647a2bec4dffa6e5081122c8c01b.ctex
+Completed load for: 'res://assets/modelos/arma/arma_2.jpg' remapped 'res://assets/modelos/arma/arma_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/arma/arma.glb' remapped 'res://assets/modelos/arma/arma.glb' at thread -1
+Loading resource: res://scenes/floresta.tscn remapped: res://scenes/floresta.tscn
+Loading resource: res://scripts/floresta.gd remapped: res://scripts/floresta.gd
+Completed load for: 'res://scripts/floresta.gd' remapped 'res://scripts/floresta.gd' at thread -1
+Completed load for: 'res://scenes/floresta.tscn' remapped 'res://scenes/floresta.tscn' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged.glb remapped: res://assets/modelos/heroi/heroi_rigged.glb
+Loading resource: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn remapped: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex remapped: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex remapped: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex remapped: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex remapped: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged.glb' remapped 'res://assets/modelos/heroi/heroi_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/arma/arma.glb remapped: res://assets/modelos/arma/arma.glb
+Loading resource: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn remapped: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn
+Loading resource: res://assets/modelos/arma/arma_0.jpg remapped: res://assets/modelos/arma/arma_0.jpg
+Loading resource: res://.godot/imported/arma_0.jpg-41c7ebdc5a2362120a94316ecb194341.ctex remapped: res://.godot/imported/arma_0.jpg-41c7ebdc5a2362120a94316ecb194341.ctex
+Completed load for: 'res://assets/modelos/arma/arma_0.jpg' remapped 'res://assets/modelos/arma/arma_0.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_1.jpg remapped: res://assets/modelos/arma/arma_1.jpg
+Loading resource: res://.godot/imported/arma_1.jpg-9e055166d5576fd69da07880f28180c4.ctex remapped: res://.godot/imported/arma_1.jpg-9e055166d5576fd69da07880f28180c4.ctex
+Completed load for: 'res://assets/modelos/arma/arma_1.jpg' remapped 'res://assets/modelos/arma/arma_1.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_3.jpg remapped: res://assets/modelos/arma/arma_3.jpg
+Loading resource: res://.godot/imported/arma_3.jpg-021ee03b9805fdfe43b9b6f6d8992509.ctex remapped: res://.godot/imported/arma_3.jpg-021ee03b9805fdfe43b9b6f6d8992509.ctex
+Completed load for: 'res://assets/modelos/arma/arma_3.jpg' remapped 'res://assets/modelos/arma/arma_3.jpg' at thread -1
+Loading resource: res://assets/modelos/arma/arma_2.jpg remapped: res://assets/modelos/arma/arma_2.jpg
+Loading resource: res://.godot/imported/arma_2.jpg-8b9f647a2bec4dffa6e5081122c8c01b.ctex remapped: res://.godot/imported/arma_2.jpg-8b9f647a2bec4dffa6e5081122c8c01b.ctex
+Completed load for: 'res://assets/modelos/arma/arma_2.jpg' remapped 'res://assets/modelos/arma/arma_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/arma/arma.glb' remapped 'res://assets/modelos/arma/arma.glb' at thread -1
+Loading resource: res://assets/modelos/arma/arma.glb remapped: res://assets/modelos/arma/arma.glb
+Loading resource: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn remapped: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn
+Completed load for: 'res://assets/modelos/arma/arma.glb' remapped 'res://assets/modelos/arma/arma.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Loading resource: res://assets/modelos/goblin/goblin_rigged_1.jpg remapped: res://assets/modelos/goblin/goblin_rigged_1.jpg
+Loading resource: res://.godot/imported/goblin_rigged_1.jpg-8ef9d545bd891154c453c43129568d0c.ctex remapped: res://.godot/imported/goblin_rigged_1.jpg-8ef9d545bd891154c453c43129568d0c.ctex
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged_1.jpg' remapped 'res://assets/modelos/goblin/goblin_rigged_1.jpg' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged_0.jpg remapped: res://assets/modelos/goblin/goblin_rigged_0.jpg
+Loading resource: res://.godot/imported/goblin_rigged_0.jpg-dc9da35e218de9a4953eb9a34edb2eb3.ctex remapped: res://.godot/imported/goblin_rigged_0.jpg-dc9da35e218de9a4953eb9a34edb2eb3.ctex
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged_0.jpg' remapped 'res://assets/modelos/goblin/goblin_rigged_0.jpg' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged_2.jpg remapped: res://assets/modelos/goblin/goblin_rigged_2.jpg
+Loading resource: res://.godot/imported/goblin_rigged_2.jpg-b966560f7aa37132cbc9aa28cb837772.ctex remapped: res://.godot/imported/goblin_rigged_2.jpg-b966560f7aa37132cbc9aa28cb837772.ctex
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged_2.jpg' remapped 'res://assets/modelos/goblin/goblin_rigged_2.jpg' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged_3.jpg remapped: res://assets/modelos/goblin/goblin_rigged_3.jpg
+Loading resource: res://.godot/imported/goblin_rigged_3.jpg-5f47fd4c730b2f6e87f946ec1ba327a8.ctex remapped: res://.godot/imported/goblin_rigged_3.jpg-5f47fd4c730b2f6e87f946ec1ba327a8.ctex
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged_3.jpg' remapped 'res://assets/modelos/goblin/goblin_rigged_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Loading resource: res://assets/modelos/rato/rato_0.jpg remapped: res://assets/modelos/rato/rato_0.jpg
+Loading resource: res://.godot/imported/rato_0.jpg-69701cbdb65c91fda53c8af295dc4973.ctex remapped: res://.godot/imported/rato_0.jpg-69701cbdb65c91fda53c8af295dc4973.ctex
+Completed load for: 'res://assets/modelos/rato/rato_0.jpg' remapped 'res://assets/modelos/rato/rato_0.jpg' at thread -1
+Loading resource: res://assets/modelos/rato/rato_1.jpg remapped: res://assets/modelos/rato/rato_1.jpg
+Loading resource: res://.godot/imported/rato_1.jpg-d2032a3daa358155c8df451e514205ed.ctex remapped: res://.godot/imported/rato_1.jpg-d2032a3daa358155c8df451e514205ed.ctex
+Completed load for: 'res://assets/modelos/rato/rato_1.jpg' remapped 'res://assets/modelos/rato/rato_1.jpg' at thread -1
+Loading resource: res://assets/modelos/rato/rato_3.jpg remapped: res://assets/modelos/rato/rato_3.jpg
+Loading resource: res://.godot/imported/rato_3.jpg-d9e75a71743c1ec38608f594266e7985.ctex remapped: res://.godot/imported/rato_3.jpg-d9e75a71743c1ec38608f594266e7985.ctex
+Completed load for: 'res://assets/modelos/rato/rato_3.jpg' remapped 'res://assets/modelos/rato/rato_3.jpg' at thread -1
+Loading resource: res://assets/modelos/rato/rato_2.jpg remapped: res://assets/modelos/rato/rato_2.jpg
+Loading resource: res://.godot/imported/rato_2.jpg-975202efce0d58ee43b5d7c5326934bc.ctex remapped: res://.godot/imported/rato_2.jpg-975202efce0d58ee43b5d7c5326934bc.ctex
+Completed load for: 'res://assets/modelos/rato/rato_2.jpg' remapped 'res://assets/modelos/rato/rato_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged_1.jpg remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged_1.jpg
+Loading resource: res://.godot/imported/cavaleiro_rigged_1.jpg-f735055dbeddf963095b81cfbc292194.ctex remapped: res://.godot/imported/cavaleiro_rigged_1.jpg-f735055dbeddf963095b81cfbc292194.ctex
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged_1.jpg' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged_1.jpg' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged_0.jpg remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged_0.jpg
+Loading resource: res://.godot/imported/cavaleiro_rigged_0.jpg-036caf0d3660ae4ae04c815f8528c069.ctex remapped: res://.godot/imported/cavaleiro_rigged_0.jpg-036caf0d3660ae4ae04c815f8528c069.ctex
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged_0.jpg' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged_0.jpg' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged_2.jpg remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged_2.jpg
+Loading resource: res://.godot/imported/cavaleiro_rigged_2.jpg-2bc99325aaf0ba8b76e3123c4d77c259.ctex remapped: res://.godot/imported/cavaleiro_rigged_2.jpg-2bc99325aaf0ba8b76e3123c4d77c259.ctex
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged_2.jpg' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged_2.jpg' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged_3.jpg remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged_3.jpg
+Loading resource: res://.godot/imported/cavaleiro_rigged_3.jpg-da1933412f6b8841a8d86d5aa3501468.ctex remapped: res://.godot/imported/cavaleiro_rigged_3.jpg-da1933412f6b8841a8d86d5aa3501468.ctex
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged_3.jpg' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://scripts/bau.gd remapped: res://scripts/bau.gd
+Completed load for: 'res://scripts/bau.gd' remapped 'res://scripts/bau.gd' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+Loading resource: res://assets/modelos/rato/rato.glb remapped: res://assets/modelos/rato/rato.glb
+Loading resource: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn remapped: res://.godot/imported/rato.glb-5cdae41220047f19d6537c3e0ace1a58.scn
+Completed load for: 'res://assets/modelos/rato/rato.glb' remapped 'res://assets/modelos/rato/rato.glb' at thread -1
+[autoplay] na floresta: floresta
+Loading resource: res://assets/modelos/goblin/goblin_rigged.glb remapped: res://assets/modelos/goblin/goblin_rigged.glb
+Loading resource: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn remapped: res://.godot/imported/goblin_rigged.glb-1704e536b2f1a201de8d0ccf6fee88a8.scn
+Completed load for: 'res://assets/modelos/goblin/goblin_rigged.glb' remapped 'res://assets/modelos/goblin/goblin_rigged.glb' at thread -1
+[autoplay] enemy rig: variant=goblin animation_player=true skeleton=true clips=true
+[autoplay] inimigo morto: true
+Loading resource: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb remapped: res://assets/modelos/cavaleiro/cavaleiro_rigged.glb
+Loading resource: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn remapped: res://.godot/imported/cavaleiro_rigged.glb-e3c0e2d7ae8a1d1487b9bfce4d252246.scn
+Completed load for: 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' remapped 'res://assets/modelos/cavaleiro/cavaleiro_rigged.glb' at thread -1
+[autoplay] enemy rig: variant=cavaleiro_trevas animation_player=true skeleton=true clips=true
+Loading resource: res://assets/modelos/dragao_jovem/dragao_jovem_rigged.glb remapped: res://assets/modelos/dragao_jovem/dragao_jovem_rigged.glb
+Loading resource: res://.godot/imported/dragao_jovem_rigged.glb-a9911f0d9152ce978ac35f37cd9f6875.scn remapped: res://.godot/imported/dragao_jovem_rigged.glb-a9911f0d9152ce978ac35f37cd9f6875.scn
+Loading resource: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_1.jpg remapped: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_1.jpg
+Loading resource: res://.godot/imported/dragao_jovem_rigged_1.jpg-09438db3032c262e8581cf5059101ff6.ctex remapped: res://.godot/imported/dragao_jovem_rigged_1.jpg-09438db3032c262e8581cf5059101ff6.ctex
+Completed load for: 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_1.jpg' remapped 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_1.jpg' at thread -1
+Loading resource: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_0.jpg remapped: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_0.jpg
+Loading resource: res://.godot/imported/dragao_jovem_rigged_0.jpg-ea015c287a449ca50de2875b8f13bcb8.ctex remapped: res://.godot/imported/dragao_jovem_rigged_0.jpg-ea015c287a449ca50de2875b8f13bcb8.ctex
+Completed load for: 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_0.jpg' remapped 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_0.jpg' at thread -1
+Loading resource: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_2.jpg remapped: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_2.jpg
+Loading resource: res://.godot/imported/dragao_jovem_rigged_2.jpg-8207c0f8a4e1c230c8570efd4fbc39f8.ctex remapped: res://.godot/imported/dragao_jovem_rigged_2.jpg-8207c0f8a4e1c230c8570efd4fbc39f8.ctex
+Completed load for: 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_2.jpg' remapped 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_2.jpg' at thread -1
+Loading resource: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_3.jpg remapped: res://assets/modelos/dragao_jovem/dragao_jovem_rigged_3.jpg
+Loading resource: res://.godot/imported/dragao_jovem_rigged_3.jpg-9a5a5afe2e48a1824a46fbc7c41b6d45.ctex remapped: res://.godot/imported/dragao_jovem_rigged_3.jpg-9a5a5afe2e48a1824a46fbc7c41b6d45.ctex
+Completed load for: 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_3.jpg' remapped 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged.glb' remapped 'res://assets/modelos/dragao_jovem/dragao_jovem_rigged.glb' at thread -1
+[autoplay] enemy rig: variant=dragao_jovem animation_player=true skeleton=true clips=true
+Loading resource: res://assets/modelos/arma/arma.glb remapped: res://assets/modelos/arma/arma.glb
+Loading resource: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn remapped: res://.godot/imported/arma.glb-dd165b65202be5060d711bf6999c26a9.scn
+Completed load for: 'res://assets/modelos/arma/arma.glb' remapped 'res://assets/modelos/arma/arma.glb' at thread -1
+[autoplay] pickup GLB staged: true
+[autoplay] pickup collected: true
+[autoplay] level up: 1 -> 3
+Loading resource: res://scripts/ui/inventario.gd remapped: res://scripts/ui/inventario.gd
+Completed load for: 'res://scripts/ui/inventario.gd' remapped 'res://scripts/ui/inventario.gd' at thread -1
+Loading resource: res://scripts/ui/try_again.gd remapped: res://scripts/ui/try_again.gd
+Completed load for: 'res://scripts/ui/try_again.gd' remapped 'res://scripts/ui/try_again.gd' at thread -1
+[autoplay] save/load OK: true | nivel=3 ouro=36
+[autoplay] LOOP COMPLETO VALIDADO
+[autoplay] audio shutdown requested: true
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+Leaked instance: AudioStreamWAV:9223372080811083261 - Reference count: 1
+Leaked instance: AudioStreamPlaybackWAV:9223372082824349191 - Reference count: 1
+Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).
+Orphan StringName: Master (static: 0, total: 2)
+StringName: 1 unclaimed string names at exit.

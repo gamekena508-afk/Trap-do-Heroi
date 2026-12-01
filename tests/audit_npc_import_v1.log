@@ -1,0 +1,6 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[npc-audit] role=aldeao bounds=[P: (-0.818265, 0.000033, -0.174478), S: (1.634407, 1.898869, 0.345663)] meshes=1
+[npc-audit] mesh=Mesh_0 local_aabb=[P: (-0.818265, 0.000033, -0.174478), S: (1.634407, 1.898869, 0.345663)] transform=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+[npc-audit] role=anao bounds=[P: (-0.95081, -0.000116, -0.299043), S: (1.899883, 1.787511, 0.595248)] meshes=1
+[npc-audit] mesh=Mesh_0 local_aabb=[P: (-0.95081, -0.000116, -0.299043), S: (1.899883, 1.787511, 0.595248)] transform=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]

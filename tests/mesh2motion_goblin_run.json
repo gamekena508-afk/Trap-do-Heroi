@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "run_id": "m2m-goblin-20260825T082242-03",
+  "status": "succeeded_with_warning",
+  "started_at": "2026-08-25T07:57:00-03:00",
+  "finished_at": "2026-08-25T08:22:42-03:00",
+  "actor": "Codex",
+  "operation": "rig_and_integrate_enemy",
+  "provider": "Mesh2Motion local",
+  "model": "Human skeleton template",
+  "model_revision": "Mesh2Motion commit 118791c930e2b7be48231b3b33ee87328916ca06",
+  "runtime": {
+    "mesh2motion": "Chromium 150.0.7871.46 via CDP",
+    "blender": "/usr/bin/blender 5.1.2",
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 4.7.stable.official.5b4e0cb0f"
+  },
+  "device": "CPU/GPU details unavailable for Mesh2Motion; Godot headless validation",
+  "parameters": {
+    "input": "goblin.glb",
+    "skeleton": "human",
+    "animations": ["Death A", "Hit Knockback", "Idle A", "Sword Attack", "Walk"],
+    "export_format": "GLB"
+  },
+  "input_artifact": {
+    "path": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/assets/modelos/goblin/goblin.glb",
+    "bytes": 17756240,
+    "sha256": "0dd6f93d1888795d54cbe486c2192783296363f74d5616f6fec62be8cada0dc4"
+  },
+  "output_artifact": {
+    "staging_path": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/tests/staging/goblin-mesh2motion/exported-model.glb",
+    "promoted_path": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/assets/modelos/goblin/goblin_rigged.glb",
+    "bytes": 18576464,
+    "sha256": "a316b1a638b3db6e251900bd1ab6a781d6b3cb45a02a66a36218c0980d7e3e07"
+  },
+  "blender_validation": {
+    "exit_code": 0,
+    "armatures": 1,
+    "bones": 66,
+    "skinned_meshes": 1,
+    "actions": ["Death_A", "Hit_Knockback", "Idle_A", "Sword_Attack", "Walk"],
+    "deformation_vertex_delta": {
+      "Death_A": 168486.250142,
+      "Hit_Knockback": 231127.507175,
+      "Idle_A": 972.447552,
+      "Sword_Attack": 216979.572588,
+      "Walk": 174931.153593
+    }
+  },
+  "godot_validation": {
+    "import_exit_code": 0,
+    "runtime_exit_code": 0,
+    "enemy_animation_player": true,
+    "enemy_clips": true,
+    "enemy_defeated": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "headless_log": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/tests/runtime_goblin_headless.log",
+    "headless_log_sha256": "2417f2d6f4bd5546a4b67cda5bfeb543c756a772b0a2bf56c77f665f39828a3a",
+    "post_write_log": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/tests/runtime_goblin_headless_final.log",
+    "post_write_log_sha256": "2417f2d6f4bd5546a4b67cda5bfeb543c756a772b0a2bf56c77f665f39828a3a",
+    "post_write_exit_code": 0,
+    "post_write_leak_warning": true
+  },
+  "warnings": [
+    "The final post-write headless run emits 2 ObjectDB leak lines at shutdown; the verbose diagnostic identifies them as AudioStreamWAV and AudioStreamPlaybackWAV."
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts",
+  "visual_quality": "NOT VERIFIED: same-state perceptual review remains open"
+}

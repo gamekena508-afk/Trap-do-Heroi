@@ -1,0 +1,616 @@
+{
+	"operation": "inventario_visual_inimigos",
+	"variantes": {
+		"cavaleiro_caos": {
+			"acessorios": [],
+			"altura_medida_m": 3.58,
+			"aviso_em_y": 4.16,
+			"clipes": [
+				"Death_A",
+				"Hit_Knockback",
+				"Idle_A",
+				"Sword_Attack",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.6,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 2.78,
+			"malhas": [
+				{
+					"nome": "Mesh_0",
+					"tem_skin": true,
+					"vertices": 74991,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"cavaleiro_trevas": {
+			"acessorios": [],
+			"altura_medida_m": 2.7,
+			"aviso_em_y": 3.12,
+			"clipes": [
+				"Death_A",
+				"Hit_Knockback",
+				"Idle_A",
+				"Sword_Attack",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.2,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 2.08,
+			"malhas": [
+				{
+					"nome": "Mesh_0",
+					"tem_skin": true,
+					"vertices": 74991,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"dragao_jovem": {
+			"acessorios": [],
+			"altura_medida_m": 3.61,
+			"aviso_em_y": 3.95,
+			"clipes": [
+				"Fly_Flap",
+				"Fly_Glide",
+				"Idle",
+				"Rest_Pose",
+				"Walk",
+				"acao/Fly_Flap",
+				"acao/Fly_Glide",
+				"acao/Idle",
+				"acao/Rest_Pose",
+				"acao/Walk"
+			],
+			"escala_visual": 1.0,
+			"estados": [
+				"Ataque",
+				"Voar",
+				"Planar",
+				"Dano",
+				"Morte"
+			],
+			"largura_medida_m": 3.0,
+			"malhas": [
+				{
+					"nome": "Mesh_0",
+					"tem_skin": true,
+					"vertices": 89985,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"elfa_arqueira": {
+			"acessorios": [
+				{
+					"centro_mundo": "(0.43, 0.83, 0.1)",
+					"escala": "(1.0, 1.0, 1.0)",
+					"nome": "Acessorio_arco",
+					"osso": "hand_l",
+					"tamanho_mundo_m": "(1.15, 1.34, 1.06)"
+				},
+				{
+					"centro_mundo": "(-0.19, 1.56, -0.18)",
+					"escala": "(1.0, 1.0, 1.0)",
+					"nome": "Acessorio_aljava",
+					"osso": "spine_03",
+					"tamanho_mundo_m": "(0.62, 0.68, 0.46)"
+				}
+			],
+			"altura_medida_m": 2.13,
+			"aviso_em_y": 2.47,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.0,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.51,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 54000,
+					"visivel": true
+				},
+				{
+					"nome": "Mesh_0",
+					"tem_skin": false,
+					"vertices": 23403,
+					"visivel": true
+				},
+				{
+					"nome": "Mesh_0",
+					"tem_skin": false,
+					"vertices": 9465,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"elfa_maga": {
+			"acessorios": [
+				{
+					"centro_mundo": "(-0.13, 0.99, -0.26)",
+					"escala": "(1.0, 1.0, 1.0)",
+					"nome": "Acessorio_cajado",
+					"osso": "hand_r",
+					"tamanho_mundo_m": "(0.65, 1.47, 1.07)"
+				}
+			],
+			"altura_medida_m": 2.11,
+			"aviso_em_y": 2.45,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.0,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.0,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 53997,
+					"visivel": true
+				},
+				{
+					"nome": "Mesh_0",
+					"tem_skin": false,
+					"vertices": 12936,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"elfa_matriarca": {
+			"acessorios": [
+				{
+					"centro_mundo": "(-0.15, 1.13, -0.3)",
+					"escala": "(1.0, 1.0, 1.0)",
+					"nome": "Acessorio_cajado",
+					"osso": "hand_r",
+					"tamanho_mundo_m": "(0.75, 1.68, 1.23)"
+				}
+			],
+			"altura_medida_m": 2.44,
+			"aviso_em_y": 2.84,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.15,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 2.2,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 54000,
+					"visivel": true
+				},
+				{
+					"nome": "Mesh_0",
+					"tem_skin": false,
+					"vertices": 12936,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"goblin": {
+			"acessorios": [],
+			"altura_medida_m": 1.77,
+			"aviso_em_y": 2.07,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 0.9,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.0,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 54000,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"maga_fogo": {
+			"acessorios": [
+				{
+					"centro_mundo": "(-0.14, 1.04, -0.27)",
+					"escala": "(1.0, 1.0, 1.0)",
+					"nome": "Acessorio_cajado",
+					"osso": "hand_r",
+					"tamanho_mundo_m": "(0.68, 1.56, 1.11)"
+				}
+			],
+			"altura_medida_m": 2.19,
+			"aviso_em_y": 2.55,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.05,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.54,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 54000,
+					"visivel": true
+				},
+				{
+					"nome": "Mesh_0",
+					"tem_skin": false,
+					"vertices": 12936,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"orc": {
+			"acessorios": [],
+			"altura_medida_m": 2.75,
+			"aviso_em_y": 3.14,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.12,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.73,
+			"malhas": [
+				{
+					"nome": "Skinned Mesh 0",
+					"tem_skin": true,
+					"vertices": 54000,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"rato_guerreiro": {
+			"acessorios": [],
+			"altura_medida_m": 1.46,
+			"aviso_em_y": 1.8,
+			"clipes": [
+				"Greeting",
+				"Idle_A",
+				"Idle_Talking",
+				"Jog",
+				"Walk",
+				"acao/Backflip",
+				"acao/Death_A",
+				"acao/Hit_Chest",
+				"acao/Hit_Head",
+				"acao/Hit_Knockback",
+				"acao/Idle_A",
+				"acao/Jog",
+				"acao/Roll",
+				"acao/Sprint",
+				"acao/Sword_Attack",
+				"acao/Sword_Block",
+				"acao/Sword_Regular_B",
+				"acao/Victory",
+				"acao/Walk",
+				"acao/Walk_Backwards"
+			],
+			"escala_visual": 1.0,
+			"estados": [
+				"Ataque",
+				"Ataque_B",
+				"Defender",
+				"Rolar",
+				"Recuar",
+				"Dano",
+				"Repelido",
+				"Vitoria",
+				"Morte"
+			],
+			"largura_medida_m": 1.0,
+			"malhas": [
+				{
+					"nome": "Mesh_0",
+					"tem_skin": true,
+					"vertices": 74988,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		},
+		"vharkul": {
+			"acessorios": [],
+			"altura_medida_m": 6.41,
+			"aviso_em_y": 6.75,
+			"clipes": [
+				"Fly_Flap",
+				"Fly_Glide",
+				"Idle",
+				"Rest_Pose",
+				"Walk",
+				"acao/Fly_Flap",
+				"acao/Fly_Glide",
+				"acao/Idle",
+				"acao/Rest_Pose",
+				"acao/Walk"
+			],
+			"escala_visual": 1.0,
+			"estados": [
+				"Ataque",
+				"Voar",
+				"Planar",
+				"Dano",
+				"Morte"
+			],
+			"largura_medida_m": 8.72,
+			"malhas": [
+				{
+					"nome": "Mesh_0",
+					"tem_skin": true,
+					"vertices": 119928,
+					"visivel": true
+				}
+			],
+			"pes_em_y": 0.0,
+			"tem_animation_player": true,
+			"tem_esqueleto": true,
+			"tem_maquina": true
+		}
+	}
+}

@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arvore_seca.glb",
+  "saida": "tools/neural_staging/preparado/arvore_seca.glb",
+  "orcamento_faces": 5000,
+  "lado_textura": 512,
+  "altura_alvo_m": 4.0,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 288621,
+    "faces": 443842,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15724028
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 39362,
+    "faces": 14074,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 1504132
+  },
+  "reducao_faces_pct": 96.83,
+  "reducao_bytes_pct": 90.43
+}

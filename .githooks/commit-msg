@@ -1,0 +1,5 @@
+#!/bin/sh
+# Git hook commit-msg. Instalar: bash tools/instalar_hooks.sh
+set -eu
+raiz=$(git rev-parse --show-toplevel)
+exec "$raiz/.githooks/validar-mensagem.sh" "$1"

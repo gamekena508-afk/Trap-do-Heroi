@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "run_id": "postcheck-hud-toast-banner-20260825T1200-01",
+  "status": "passed_with_warning",
+  "actor": "Codex",
+  "operation": "same_state_hud_readability_recheck",
+  "changed_file": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/ui/hud.gd",
+  "change": "Replaced the free-floating toast label with a framed banner and extended its readable interval to three seconds.",
+  "commands": {
+    "import": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "headless_runtime": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3",
+    "visual_runtime": "HERO_AUTOPLAY=1 xvfb-run -a /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3"
+  },
+  "exit_codes": {
+    "import": 0,
+    "headless_runtime": 0,
+    "visual_runtime": 0
+  },
+  "observed": {
+    "forest_capture": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_05_floresta.png",
+    "forest_capture_sha256": "9ea8371a635aec6d27607115b07d19a75c2a2b8cc0fa85b8a4507e387fa23171",
+    "combat_capture": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_06_combate.png",
+    "combat_capture_sha256": "9010670ba6a2c1733a53f2b6ad65fd07744a60f987f1e2e62a472f38ceefde55",
+    "boss_checkpoint": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "script_errors": false
+  },
+  "artifacts": {
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_hud_toast_banner_fix.log",
+    "import_log_sha256": "480495d80feef6b4a104a237e1466f281bb17e5f8d0c93b7eef0ea61645d9495",
+    "headless_runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_hud_toast_banner_headless.log",
+    "visual_runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_hud_toast_banner_final_xvfb.log",
+    "visual_runtime_log_sha256": "1331dbf30dd54cd3afd532fd9ba4bc2e9cd642a7854093f1fc7be3544e51ef5a"
+  },
+  "warnings": [
+    "Visual runtime used Mesa llvmpipe under Xvfb and reported unsupported V-Sync",
+    "Independent AAA perceptual approval remains NOT VERIFIED"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

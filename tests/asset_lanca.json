@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/lanca.glb",
+  "saida": "tools/neural_staging/preparado/lanca.glb",
+  "orcamento_faces": 1000,
+  "lado_textura": 512,
+  "altura_alvo_m": 2.1,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 72946,
+    "faces": 121370,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 6359596,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 5925,
+    "faces": 2180,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 286252,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 98.2,
+  "reducao_bytes_pct": 95.5
+}

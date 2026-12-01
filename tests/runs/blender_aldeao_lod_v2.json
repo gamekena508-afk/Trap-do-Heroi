@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "operation": "audit_rigged_humanoid_glb",
+  "status": "passed_static_and_deformation",
+  "runtime": "Blender 5.1.2",
+  "input": {
+    "path": "tools/optimized-staging/aldeao_clean_v2/aldeao_rigged_lod.glb",
+    "bytes": 3584948,
+    "sha256": "ce52b839dd1021306d7c3bece006eea405373079b630949a718e7a347825a1a7"
+  },
+  "rig": {
+    "armatures": 1,
+    "bones": 56,
+    "mesh_objects": 2,
+    "skinned_meshes": [
+      "Mesh_0"
+    ],
+    "actions": [
+      "Greeting",
+      "Idle_A",
+      "Idle_Talking",
+      "Jog",
+      "Walk"
+    ]
+  },
+  "deformation": {
+    "Idle_A": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 75.0,
+      "sample_frame": 38,
+      "max_vertex_delta": 0.007924898515428757,
+      "non_zero": true
+    },
+    "Walk": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 40.0,
+      "sample_frame": 20,
+      "max_vertex_delta": 0.7053278429531046,
+      "non_zero": true
+    },
+    "Jog": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 28.0,
+      "sample_frame": 14,
+      "max_vertex_delta": 1.5722372333483583,
+      "non_zero": true
+    },
+    "Idle_Talking": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 88.0,
+      "sample_frame": 44,
+      "max_vertex_delta": 0.09751949368330887,
+      "non_zero": true
+    },
+    "Greeting": {
+      "present": true,
+      "frame_start": 1.0,
+      "frame_end": 116.0,
+      "sample_frame": 58,
+      "max_vertex_delta": 0.6819623608662431,
+      "non_zero": true
+    }
+  },
+  "render": {
+    "action": "Walk",
+    "path": "tests/runs/blender_aldeao_lod_walk_v2.png",
+    "width": 720,
+    "height": 900
+  },
+  "warnings": [
+    "Numerical deformation does not replace visual shoulder, hip, knee, hand, and beard inspection."
+  ]
+}

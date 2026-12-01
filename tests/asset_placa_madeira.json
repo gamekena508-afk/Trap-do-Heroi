@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/placa_madeira.glb",
+  "saida": "tools/neural_staging/preparado/placa_madeira.glb",
+  "orcamento_faces": 900,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.9,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 272289,
+    "faces": 499012,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15234100,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 10383,
+    "faces": 3801,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 445804,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.24,
+  "reducao_bytes_pct": 97.07
+}

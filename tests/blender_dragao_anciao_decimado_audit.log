@@ -1,0 +1,68 @@
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+10:23:59 | INFO: Data are loaded, start creating Blender stuff
+10:23:59 | INFO: Blender create Mesh node 0
+10:24:00 | INFO: glTF import finished in 0.94s
+{
+  "input": "tests/staging/dragao-anciao-mesh2motion-decimado/exported-model.glb",
+  "bytes": 9048848,
+  "armatures": [
+    {
+      "name": "Skinned Mesh 0",
+      "bones": 99
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Mesh_0",
+      "vertices": 93522,
+      "polygons": 136168
+    },
+    {
+      "name": "Icosphere",
+      "vertices": 42,
+      "polygons": 80
+    }
+  ],
+  "skinned_meshes": [
+    "Mesh_0"
+  ],
+  "actions": {
+    "Fly_Flap": {
+      "frame_start": 1.0,
+      "frame_end": 18.0,
+      "max_vertex_delta": 0.048955054783902156,
+      "non_zero": true
+    },
+    "Fly_Glide": {
+      "frame_start": 1.0,
+      "frame_end": 48.0,
+      "max_vertex_delta": 0.048955054783902156,
+      "non_zero": true
+    },
+    "Idle": {
+      "frame_start": 1.0,
+      "frame_end": 48.0,
+      "max_vertex_delta": 0.048955054783902156,
+      "non_zero": true
+    },
+    "Rest_Pose": {
+      "frame_start": 1.0,
+      "frame_end": 5.0,
+      "max_vertex_delta": 0.45382885153006847,
+      "non_zero": true
+    },
+    "Walk": {
+      "frame_start": 1.0,
+      "frame_end": 32.0,
+      "max_vertex_delta": 0.048955054783902156,
+      "non_zero": true
+    }
+  }
+}
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 10:38:26)
+
+Blender quit

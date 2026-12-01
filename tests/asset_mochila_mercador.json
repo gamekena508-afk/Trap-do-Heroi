@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/mochila_mercador.glb",
+  "saida": "tools/neural_staging/preparado/mochila_mercador.glb",
+  "orcamento_faces": 1400,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.5,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 298393,
+    "faces": 499965,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 18238564,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 16327,
+    "faces": 4239,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 551996,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.15,
+  "reducao_bytes_pct": 96.97
+}

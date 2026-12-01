@@ -1,0 +1,70 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "assets/modelos/goblin/goblin_rigged.glb",
+  "saida": "tools/orcamento/goblin_rigged.glb",
+  "orcamento_faces": 25000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 0.0,
+  "antes": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 210390,
+    "faces": 391412,
+    "texturas": {
+      "Image_0": [
+        2048,
+        2048
+      ],
+      "Image_1": [
+        2048,
+        2048
+      ],
+      "Image_2": [
+        2048,
+        2048
+      ],
+      "Image_3": [
+        2048,
+        2048
+      ]
+    },
+    "bytes": 18576464,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "depois": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 21454,
+    "faces": 25017,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ],
+      "Image_2": [
+        1024,
+        1024
+      ],
+      "Image_3": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 1908640,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "reducao_faces_pct": 93.61,
+  "reducao_bytes_pct": 89.73
+}

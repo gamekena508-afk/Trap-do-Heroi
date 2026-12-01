@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "run_id": "postcheck-boss-visual-20260825T1135-01",
+  "status": "passed_with_warning",
+  "actor": "Codex",
+  "operation": "controlled_vharkul_visual_checkpoint",
+  "changed_files": [
+    "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/autoload/debug_shots.gd",
+    "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/inimigo.gd"
+  ],
+  "change": "Added a debug-only close camera checkpoint and a restrained Vharkul rim light; gameplay stats and collision are unchanged.",
+  "commands": {
+    "import": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "visual_runtime": "HERO_AUTOPLAY=1 xvfb-run -a /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3"
+  },
+  "exit_codes": {
+    "import": 0,
+    "visual_runtime": 0
+  },
+  "observed": {
+    "boss_variant": "vharkul",
+    "boss_animation_player": true,
+    "boss_skeleton": true,
+    "boss_clips": true,
+    "boss_upright": true,
+    "boss_capture": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_boss_vharkul.png",
+    "boss_capture_sha256": "e4356ccc11c5cd6af9575fd747eb95a0f88a1a96c10f9698bd8793d458154ba3",
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true
+  },
+  "artifacts": {
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_boss_presentation_fix.log",
+    "import_log_sha256": "ff206892c0d78217e9ba1cbf8f752f996f092385ef8977a5aeadd9c58fe351a1",
+    "visual_runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_boss_presentation_fix_xvfb.log",
+    "visual_runtime_log_sha256": "1331dbf30dd54cd3afd532fd9ba4bc2e9cd642a7854093f1fc7be3544e51ef5a"
+  },
+  "warnings": [
+    "Visual runtime used Mesa llvmpipe under Xvfb and reported unsupported V-Sync",
+    "Independent AAA perceptual approval remains NOT VERIFIED"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

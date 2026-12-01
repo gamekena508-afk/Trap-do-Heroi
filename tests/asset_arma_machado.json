@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arma_machado.glb",
+  "saida": "tools/neural_staging/preparado/arma_machado.glb",
+  "orcamento_faces": 1600,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.1,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 164307,
+    "faces": 274245,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 11132424,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 15900,
+    "faces": 5691,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 666500,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 97.92,
+  "reducao_bytes_pct": 94.01
+}

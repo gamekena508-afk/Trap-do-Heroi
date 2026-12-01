@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "operation": "audit_rigged_humanoid_glb",
+  "status": "passed_static_and_deformation",
+  "runtime": "Blender 5.1.2",
+  "input": {
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tools/mesh2motion-staging/aldeao_clean_v1/exported-model.glb",
+    "bytes": 20883732,
+    "sha256": "0cd80e2746241975f12c54d011fd5997e5f6ad6938efec6ec86adff1cc6137ba"
+  },
+  "rig": {
+    "armatures": 1,
+    "bones": 56,
+    "mesh_objects": 2,
+    "skinned_meshes": [
+      "Mesh_0"
+    ],
+    "actions": [
+      "Greeting",
+      "Idle_A",
+      "Idle_Talking",
+      "Jog",
+      "Walk"
+    ]
+  },
+  "deformation": {
+    "Idle_A": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 75.0,
+      "sample_frame": 38,
+      "max_vertex_delta": 0.0079253612527241,
+      "non_zero": true
+    },
+    "Walk": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 40.0,
+      "sample_frame": 20,
+      "max_vertex_delta": 0.707683365021046,
+      "non_zero": true
+    },
+    "Jog": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 28.0,
+      "sample_frame": 14,
+      "max_vertex_delta": 1.5719964914738953,
+      "non_zero": true
+    },
+    "Idle_Talking": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 88.0,
+      "sample_frame": 44,
+      "max_vertex_delta": 0.09752429197678392,
+      "non_zero": true
+    },
+    "Greeting": {
+      "present": true,
+      "frame_start": 1.0,
+      "frame_end": 116.0,
+      "sample_frame": 58,
+      "max_vertex_delta": 0.6815292190846138,
+      "non_zero": true
+    }
+  },
+  "render": {
+    "action": "Walk",
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tests/runs/blender_aldeao_rigged_walk_v1.png",
+    "width": 720,
+    "height": 900
+  },
+  "warnings": [
+    "Numerical deformation does not replace visual shoulder, hip, knee, hand, and beard inspection."
+  ]
+}

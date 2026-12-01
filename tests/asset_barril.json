@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/barril.glb",
+  "saida": "tools/neural_staging/preparado/barril.glb",
+  "orcamento_faces": 2500,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.9,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 288649,
+    "faces": 499998,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 17148112
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 12996,
+    "faces": 4140,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 522096
+  },
+  "reducao_faces_pct": 99.17,
+  "reducao_bytes_pct": 96.96
+}

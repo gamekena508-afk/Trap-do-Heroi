@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/casa_vila.glb",
+  "saida": "tools/neural_staging/preparado/casa_vila.glb",
+  "orcamento_faces": 6000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 5.0,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 294374,
+    "faces": 499968,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 17862616
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 12798,
+    "faces": 6000,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 929836
+  },
+  "reducao_faces_pct": 98.8,
+  "reducao_bytes_pct": 94.79
+}

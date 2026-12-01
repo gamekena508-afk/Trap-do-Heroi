@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "run_id": "postcheck-orientation-visual-20260825-01",
+  "status": "succeeded_with_open_visual_gate",
+  "official_runtime": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64",
+  "source_audit": {
+    "runtime": "/usr/bin/blender 5.1.2",
+    "asset": "assets/modelos/heroi/heroi_rigged.glb",
+    "mesh_dimensions_m": [0.765, 0.481, 1.814],
+    "source_rotation": [0.0, 0.0, 0.0],
+    "conclusion": "promoted Mesh2Motion export is already Y-up"
+  },
+  "changes": [
+    "ModelLib measures optional Z-up conversion before rotation",
+    "hero and enemy loaders preserve the promoted Y-up exports",
+    "forest return gate is a lit stone portal",
+    "forest sky, fog, and directional light were rebalanced"
+  ],
+  "godot_validation": {
+    "import_exit_code": 0,
+    "headless_runtime_exit_code": 0,
+    "hero_rig": true,
+    "goblin_rig": true,
+    "knight_rig": true,
+    "young_dragon_rig": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "upright_assertions": {
+      "hero": true,
+      "goblin": true,
+      "knight": true,
+      "young_dragon": true
+    },
+    "headless_log": "tests/runtime_final_orientation_visual.log",
+    "graphical_log": "tests/runtime_visual_landmark_fix_xvfb.log",
+    "captures": [
+      "tests/prova_05_floresta.png",
+      "tests/prova_06_combate.png"
+    ]
+  },
+  "open_gates": [
+    "AAA visual quality requires an independent same-state perceptual review",
+    "headless audio shutdown still reports two ObjectDB instances"
+  ]
+}

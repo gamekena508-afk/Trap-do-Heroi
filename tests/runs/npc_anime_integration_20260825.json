@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "run_id": "npc_anime_integration_20260825T2120-0300",
+  "operation": "promote_and_integrate_dedicated_village_npcs",
+  "status": "implemented_pending_post_write_commands",
+  "actor": "Codex",
+  "runtime": {
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64",
+    "blender": "/usr/bin/blender 5.1.2"
+  },
+  "outputs": [
+    {
+      "path": "assets/modelos/aldeao/aldeao_rigged_anime.glb",
+      "bytes": 3584948,
+      "sha256": "ce52b839dd1021306d7c3bece006eea405373079b630949a718e7a347825a1a7",
+      "polygons": 30000
+    },
+    {
+      "path": "assets/modelos/anao/anao_rigged_anime.glb",
+      "bytes": 4529732,
+      "sha256": "439eb584f2b99891e8228ac6846eb546bbdb2178c5879861c47b1ca92d62146a",
+      "polygons": 35000
+    }
+  ],
+  "required_clips": ["Idle_A", "Walk", "Jog", "Idle_Talking", "Greeting"],
+  "visual_artifact": {
+    "path": "tests/prova_npcs_anime_v1.png",
+    "bytes": 729197,
+    "sha256": "ee84806ab20e958b05ac514a8178983ed99c4b5f5de294e60004172af5a4c9e2"
+  },
+  "warnings": [
+    "Blender decimate reported that the applied modifier was not first; final exports passed post-export deformation and visual walk audits.",
+    "Professional environment and UI quality remain open.",
+    "Audio shutdown still reports two retained objects in the existing diagnostic."
+  ],
+  "token_usage": "unavailable: local Blender and Godot operations"
+}

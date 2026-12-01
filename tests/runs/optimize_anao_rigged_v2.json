@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "optimize_rigged_character_glb",
+  "status": "succeeded",
+  "runtime": "Blender 5.1.2",
+  "input": {
+    "path": "tools/mesh2motion-staging/anao_clean_v1/exported-model.glb",
+    "bytes": 30020500,
+    "sha256": "a41d5a5ff1a5cb45b96c83e7f2d03618cf9eac084ec1d4d0192c7067333b973e",
+    "polygons": 651494
+  },
+  "parameters": {
+    "target_polygons": 35000,
+    "decimate_ratio": 0.05372267434542759
+  },
+  "output": {
+    "path": "tools/optimized-staging/anao_clean_v2/anao_rigged_lod.glb",
+    "bytes": 4529732,
+    "sha256": "439eb584f2b99891e8228ac6846eb546bbdb2178c5879861c47b1ca92d62146a",
+    "polygons": 34999
+  },
+  "warnings": [
+    "The optimized output must pass the full post-export deformation and visual audit before promotion."
+  ]
+}

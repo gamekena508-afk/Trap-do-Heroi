@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "run_id": "audio-shutdown-probe-20260825T1100-01",
+  "status": "partial",
+  "actor": "Codex",
+  "operation": "godot_audio_shutdown_probe",
+  "runtime": {
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 4.7.stable.official.5b4e0cb0f",
+    "mode": "headless compatibility renderer with --verbose",
+    "audio_driver": "not exposed by the runtime log"
+  },
+  "correction_under_test": {
+    "debug_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/autoload/debug_shots.gd",
+    "audio_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/autoload/audio_manager.gd",
+    "drain_frames": 3,
+    "shutdown_player_release": "synchronous free after stop and stream null"
+  },
+  "command": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --verbose --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3",
+  "observations": [
+    {
+      "log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_audio_free_final.log",
+      "sha256": "84082d7191cbcc54c64613939fb874e13241ad622bbcd3a82e05d290c73c778d",
+      "exit_code": 0,
+      "loop_complete": true,
+      "leak": true,
+      "leaked_types": ["AudioStreamWAV", "AudioStreamPlaybackWAV"]
+    },
+    {
+      "log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_final_handoff.log",
+      "sha256": "7a78eefd06f75deee916e4e1af5560a28fed3990147be7758662ceca5d1c0a66",
+      "exit_code": 0,
+      "loop_complete": true,
+      "leak": false,
+      "note": "A clean run does not prove deterministic shutdown."
+    },
+    {
+      "log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_audio_drain_verbose.log",
+      "sha256": "df5a7ba0d8a901c35cbd117afea26e6ffe6b700da1eef9e23e6e2b31be77377f",
+      "exit_code": 0,
+      "loop_complete": true,
+      "leak": true,
+      "leaked_types": ["AudioStreamWAV", "AudioStreamPlaybackWAV"]
+    }
+  ],
+  "conclusion": "Gameplay and shutdown request pass, but audio shutdown remains PARTIAL and is not promoted as fixed.",
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

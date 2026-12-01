@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "run_id": "blender-dragao-jovem-20260825T0850-01",
+  "status": "succeeded",
+  "operation": "audit_rigged_dragon",
+  "runtime": {
+    "blender": "5.1.2"
+  },
+  "input_artifact": {
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tests/staging/dragao-jovem-mesh2motion/exported-model.glb",
+    "bytes": 32614264,
+    "sha256": "f637be3549e89d22854d73f933019055aabf75b3bc80b3216573ef6635ed6e50"
+  },
+  "armatures": 1,
+  "bones": 99,
+  "meshes": 3,
+  "skinned_meshes": 1,
+  "actions": [
+    "Fly_Flap",
+    "Fly_Glide",
+    "Idle",
+    "Rest_Pose",
+    "Walk"
+  ],
+  "deformation": {
+    "Fly_Flap": {
+      "frame_start": 1.0,
+      "frame_end": 18.0,
+      "max_vertex_delta": 0.055152696915805904,
+      "non_zero": true
+    },
+    "Fly_Glide": {
+      "frame_start": 1.0,
+      "frame_end": 48.0,
+      "max_vertex_delta": 0.0020096856407597,
+      "non_zero": true
+    },
+    "Idle": {
+      "frame_start": 1.0,
+      "frame_end": 48.0,
+      "max_vertex_delta": 0.0012073891195390222,
+      "non_zero": true
+    },
+    "Rest_Pose": {
+      "frame_start": 1.0,
+      "frame_end": 5.0,
+      "max_vertex_delta": 0.0,
+      "non_zero": false
+    },
+    "Walk": {
+      "frame_start": 1.0,
+      "frame_end": 32.0,
+      "max_vertex_delta": 0.035160752418253144,
+      "non_zero": true
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arbusto.glb",
+  "saida": "tools/neural_staging/preparado/arbusto.glb",
+  "orcamento_faces": 3000,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.0,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 347454,
+    "faces": 499970,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 21363040
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 33357,
+    "faces": 6670,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 822416
+  },
+  "reducao_faces_pct": 98.67,
+  "reducao_bytes_pct": 96.15
+}

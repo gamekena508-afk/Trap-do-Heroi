@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/cajado.glb",
+  "saida": "tools/neural_staging/preparado/cajado.glb",
+  "orcamento_faces": 1600,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.6,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 102551,
+    "faces": 164272,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 7826636,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 11726,
+    "faces": 4312,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 514412,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 97.38,
+  "reducao_bytes_pct": 93.43
+}

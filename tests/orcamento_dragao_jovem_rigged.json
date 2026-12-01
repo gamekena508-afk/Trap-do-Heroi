@@ -1,0 +1,70 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "assets/modelos/dragao_jovem/dragao_jovem_rigged.glb",
+  "saida": "tools/orcamento/dragao_jovem_rigged.glb",
+  "orcamento_faces": 30000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 0.0,
+  "antes": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 390485,
+    "faces": 729620,
+    "texturas": {
+      "Image_0": [
+        2048,
+        2048
+      ],
+      "Image_1": [
+        2048,
+        2048
+      ],
+      "Image_2": [
+        2048,
+        2048
+      ],
+      "Image_3": [
+        2048,
+        2048
+      ]
+    },
+    "bytes": 32614264,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "depois": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 26707,
+    "faces": 30019,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ],
+      "Image_2": [
+        1024,
+        1024
+      ],
+      "Image_3": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 2268376,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "reducao_faces_pct": 95.89,
+  "reducao_bytes_pct": 93.04
+}

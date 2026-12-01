@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "audit_unrigged_character_glb",
+  "status": "succeeded",
+  "runtime": "Blender 5.1.2",
+  "input": {
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tools/meshy-staging/anao_clean_v1/anao_clean_v1.glb",
+    "bytes": 26886684,
+    "sha256": "1850ace61d830cda52b82977ec5faa67886c7d4da2d3fa53037fdaaa631c3abf"
+  },
+  "geometry": {
+    "mesh_objects": 1,
+    "vertices": 344438,
+    "polygons": 651414,
+    "materials": 1,
+    "dimensions_xyz": [
+      1.899436,
+      0.595057,
+      1.78711
+    ]
+  },
+  "rig": {
+    "armatures": 0,
+    "bones": 0,
+    "actions": []
+  },
+  "render": {
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tests/runs/blender_anao_clean_v1.png",
+    "width": 720,
+    "height": 900
+  },
+  "warnings": [
+    "This audit does not prove deformation; rigged idle/walk/run/turn/attack checks remain required."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/caixote.glb",
+  "saida": "tools/neural_staging/preparado/caixote.glb",
+  "orcamento_faces": 2000,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.8,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 275712,
+    "faces": 499883,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15805836
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 5516,
+    "faces": 2428,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 298756
+  },
+  "reducao_faces_pct": 99.51,
+  "reducao_bytes_pct": 98.11
+}

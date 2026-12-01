@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/carroca.glb",
+  "saida": "tools/neural_staging/preparado/carroca.glb",
+  "orcamento_faces": 3000,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.6,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 283738,
+    "faces": 499996,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 16490912,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 8057,
+    "faces": 3000,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 393924,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.4,
+  "reducao_bytes_pct": 97.61
+}

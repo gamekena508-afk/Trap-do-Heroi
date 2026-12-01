@@ -1,0 +1,586 @@
+{
+	"casos": {
+		"acampamentos": {
+			"apos_destruir": 5,
+			"horda_andou": 88.0,
+			"horda_aproximou_da_vila": true,
+			"horda_estado": "marchando",
+			"hordas_criadas": 6,
+			"inicial": 6,
+			"nivel_maximo": 3,
+			"populacao_apos_48h": 69,
+			"populacao_inicial": 28,
+			"total_com_subacampamentos": 6
+		},
+		"bugs_do_pai": {
+			"alcance_de_carregamento_m": 120.0,
+			"chave_muda_com_a_voz": true,
+			"clareira_m": 24.0,
+			"derrubou_com_golpes": true,
+			"dist_ver_monstro_m": 60.0,
+			"endpoint_da_voz": "http://127.0.0.1:8021",
+			"erros": 0,
+			"golpes_com_espada": 4,
+			"golpes_com_machado": 2,
+			"tem_receber_golpe": true,
+			"terreno_segue_jogador": true,
+			"vaca_asset": "res://assets/modelos/vaca/vaca_rigged.glb",
+			"vaca_base_y": 0.0,
+			"vaca_estado": "Start",
+			"vaca_tamanho_m": "(2.07, 1.4, 1.21)",
+			"vaca_tem_esqueleto": true,
+			"vaca_tem_maquina": true,
+			"vozes_por_persona": {
+				"aldeao": "jean",
+				"ferreiro": "juergen",
+				"guarda": "javert",
+				"mercador": "giovanni"
+			}
+		},
+		"campanha": {
+			"ato_apos_chefe": 4,
+			"ato_apos_kills": 1,
+			"ato_apos_restaurar": 0,
+			"ato_inicial": 0,
+			"erros": 0,
+			"linha_pos_jogo_antes": false,
+			"linha_pos_jogo_depois": true,
+			"linhas_com_ato_min": 10,
+			"norte_inicial": "Conheça Carvalho e fale com o Guarda Rui.",
+			"norte_pos_jogo": "Carvalho respira. O bosque, agora, é problema de quem ficar."
+		},
+		"codex": {
+			"aberto_apos_morte": true,
+			"abertos_no_inicio": 0,
+			"erros": 0,
+			"inventado_entrou": false,
+			"nivel_1": 1,
+			"nivel_2": 2,
+			"nivel_orc_apos_save_ruim": 3,
+			"texto_cresceu": true,
+			"texto_fechado": "",
+			"total": 10
+		},
+		"coleta_e_venda": {
+			"deixou_toco": true,
+			"era_interagivel": true,
+			"madeira_antes": 0,
+			"madeira_depois": 2,
+			"nao_renasce": true,
+			"ouro_ganho": 8,
+			"persistiu_no_mundo": true,
+			"preco_unitario": 4,
+			"receita_de_madeira_descoberta": true,
+			"virou_marca": true
+		},
+		"controle_e_foco": {
+			"acoes_sem_controle": [],
+			"camera_no_analogico": true,
+			"erros": 0,
+			"telas_sem_foco": []
+		},
+		"cristais": {
+			"acesos_apos_um": 4,
+			"acesos_inicial": 5,
+			"ameaca_abrigado_23h": 0.0,
+			"ameaca_fora_23h": 1.0,
+			"monstro_entra_sem_protecao": true,
+			"restaurado": 5,
+			"segura_inicial": true,
+			"sem_protecao_apos_todos": true
+		},
+		"dialogo": {
+			"abriu": true,
+			"fechou": true,
+			"linha_registrada": true,
+			"movimento_bloqueado": true,
+			"voz_disponivel": true,
+			"voz_em_disco": 1,
+			"voz_endpoint": "http://127.0.0.1:8021",
+			"voz_motivo": "",
+			"voz_total": 1
+		},
+		"escala_cenario": {
+			"acessorios_com_arte": [
+				"arco",
+				"aljava",
+				"cajado",
+				"elmo_guarda",
+				"lanca",
+				"mochila",
+				"chapeu_palha",
+				"martelo"
+			],
+			"acessorios_sem_arte": [],
+			"com_arte": [
+				"arvore",
+				"arvore_seca",
+				"arvore_jovem",
+				"pedra",
+				"arbusto",
+				"toco",
+				"barril",
+				"caixote",
+				"casa",
+				"carroca",
+				"placa",
+				"banco",
+				"portao"
+			],
+			"erros": 0,
+			"pecas": {
+				"arbusto": {
+					"alvo_m": 1.0,
+					"base_y": 0.0,
+					"medido_m": 1.0
+				},
+				"arvore": {
+					"alvo_m": 4.2,
+					"base_y": 0.0,
+					"medido_m": 4.2
+				},
+				"arvore_jovem": {
+					"alvo_m": 2.4,
+					"base_y": 0.0,
+					"medido_m": 2.4
+				},
+				"arvore_seca": {
+					"alvo_m": 4.0,
+					"base_y": 0.0,
+					"medido_m": 4.0
+				},
+				"banco": {
+					"alvo_m": 0.9,
+					"base_y": 0.0,
+					"medido_m": 0.9
+				},
+				"barril": {
+					"alvo_m": 0.9,
+					"base_y": 0.0,
+					"medido_m": 0.9
+				},
+				"caixote": {
+					"alvo_m": 0.8,
+					"base_y": 0.0,
+					"medido_m": 0.8
+				},
+				"carroca": {
+					"alvo_m": 1.6,
+					"base_y": 0.0,
+					"medido_m": 1.6
+				},
+				"casa": {
+					"alvo_m": 5.0,
+					"base_y": 0.0,
+					"medido_m": 5.0
+				},
+				"pedra": {
+					"alvo_m": 1.4,
+					"base_y": 0.0,
+					"medido_m": 1.4
+				},
+				"placa": {
+					"alvo_m": 2.2,
+					"base_y": 0.0,
+					"medido_m": 2.2
+				},
+				"portao": {
+					"alvo_m": 4.4,
+					"base_y": 0.0,
+					"medido_m": 4.4
+				},
+				"toco": {
+					"alvo_m": 0.6,
+					"base_y": 0.0,
+					"medido_m": 0.6
+				}
+			},
+			"sem_arte": []
+		},
+		"fases_chefe": {
+			"aviso_apagado_apos_rugido": true,
+			"erros": 0,
+			"fase_apos_cura": 3,
+			"fase_final": 3,
+			"fase_inicial": 1,
+			"hp_max": 3000.0,
+			"mult_dano_final": 1.55,
+			"mult_vel_final": 1.45,
+			"sinais": [
+				{
+					"fase": 2,
+					"nome": "VHARKUL",
+					"total": 3
+				},
+				{
+					"fase": 3,
+					"nome": "VHARKUL",
+					"total": 3
+				}
+			],
+			"trilha_apos_encerrar": "vila",
+			"trilha_na_fase_3": "chefe_final",
+			"variante": "vharkul",
+			"viradas": [
+				{
+					"fase": 2,
+					"hp_restante_pct": 60.0,
+					"mult_dano": 1.25,
+					"mult_vel": 1.22,
+					"rugindo": true
+				},
+				{
+					"fase": 3,
+					"hp_restante_pct": 25.0,
+					"mult_dano": 1.55,
+					"mult_vel": 1.45,
+					"rugindo": true
+				}
+			]
+		},
+		"guarda_aparo": {
+			"aparo_com_leitura_em_1_2x": true,
+			"aparo_sem_leitura_em_1_2x": false,
+			"dano_com_aparo": 0.0,
+			"dano_com_guarda": 22.0,
+			"dano_sem_guarda": 40.0,
+			"erros": 0
+		},
+		"habilidades": {
+			"apice": "lam_apice",
+			"apice_apos_respec": "lam_apice",
+			"apos_save_v2": 0,
+			"bonus_dano_pct": 0.08,
+			"custo_da_arvore": 42,
+			"erros": 0,
+			"gastos_antes_respec": 14,
+			"gastos_apos_respec": 6,
+			"gastos_de_save_adulterado": 2,
+			"gua_apice_bloqueado": "ápice já escolhido: Execução",
+			"lam_2_sem_lam_1": "exige Fio Afiado",
+			"lam_apice_no_nivel_2": "exige nível 14",
+			"pontos_no_nivel_30": 35,
+			"tri_apice_bloqueado": "exige Faro de Mercado"
+		},
+		"hotbar": {
+			"bloqueou_durante_cooldown": true,
+			"entrou_em_cooldown": true,
+			"pocoes_depois": 2,
+			"selecao": 2,
+			"slot0_nome": "Poção de Vida",
+			"slot_vazio_recusa": true,
+			"tamanho": 3,
+			"usou": true
+		},
+		"intro_chefe": {
+			"camera_antes": "/root/vila/@Node3D@2153/@Camera3D@2154",
+			"camera_depois": "/root/vila/@CharacterBody3D@2024/CameraPivo/Mola/Camera",
+			"camera_do_heroi": "/root/vila/@CharacterBody3D@2024/CameraPivo/Mola/Camera",
+			"camera_durante": "/root/vila/@Node3D@2153/@Camera3D@2154",
+			"camera_e_da_intro": true,
+			"disparou_por_proximidade": true,
+			"duracao_medida_s": 3.9,
+			"erros": 0,
+			"heroi_livre_depois": true,
+			"heroi_travado_durante": true,
+			"ja_vista_depois": true,
+			"repetiu": false
+		},
+		"loot_pity": {
+			"erros": 0,
+			"item_exemplo": [
+				"id",
+				"tipo",
+				"raridade",
+				"nivel_up",
+				"qtd",
+				"nome"
+			],
+			"pior_seca_sem_epico": 29,
+			"pior_seca_sem_raro": 7,
+			"por_raridade": [
+				2357,
+				1031,
+				493,
+				119
+			],
+			"raridade_media_campo_dia": 0.61,
+			"raridade_media_campo_noite": 1.54,
+			"raridade_media_ruinas_dia": 1.55,
+			"raridades_invalidas": 0,
+			"sorteios": 4000,
+			"teto_seca_epico": 30,
+			"teto_seca_raro": 8,
+			"tipos_na_montanha": {
+				"arma": 261,
+				"elmo": 705,
+				"escudo": 291,
+				"torso": 743
+			}
+		},
+		"maestria_arma": {
+			"erros": 0,
+			"faixa_veterano": "Veterano",
+			"faixa_zero": "Aprendiz",
+			"familia_apos_save_ruim": "espada",
+			"familia_do_item_7": "machado",
+			"familias": {
+				"espada": {
+					"alcance_m": 2.4,
+					"arco_cos": 0.35,
+					"cadencia": 1.0,
+					"dano_mult": 1.0
+				},
+				"lanca": {
+					"alcance_m": 3.72,
+					"arco_cos": 0.72,
+					"cadencia": 0.88,
+					"dano_mult": 0.78
+				},
+				"machado": {
+					"alcance_m": 2.21,
+					"arco_cos": 0.1,
+					"cadencia": 1.28,
+					"dano_mult": 1.45
+				}
+			},
+			"passivo_em_veterano": true,
+			"passivo_em_zero": false,
+			"passos_combo_veterano": 4,
+			"uso_apos_save_ruim": 0
+		},
+		"missoes": {
+			"etapa_apos_8_ratos": 1,
+			"objetivo_hud": "Sem missão ativa",
+			"prereq_bloqueava": true,
+			"prereq_liberou": true,
+			"previa_recompensa_3": "250 ouro · Espada Épica",
+			"quest1_final": "done",
+			"quest1_inicial": "ativa",
+			"recusar_funciona": true
+		},
+		"nevoa": {
+			"antes": 0,
+			"apos_ir_longe": 42,
+			"apos_visitar": 21,
+			"distante_desconhecida": true,
+			"origem_conhecida": true
+		},
+		"rede_do_mundo": {
+			"assentamentos_no_raio_20": 15,
+			"conflitos_povoado_ruina": 0,
+			"cruzamentos_com_ponte": 0,
+			"cruzamentos_estrada_rio": 0,
+			"determinismo": true,
+			"erros": 0,
+			"menor_distancia_m": 309.1,
+			"pior_salto_na_emenda_m": 0.012,
+			"povoados_colados_na_vila": 0,
+			"seed": 315728
+		},
+		"relogio": {
+			"dia_as_13h": true,
+			"dia_virou": true,
+			"energia_sol": [
+				0.403,
+				0.909,
+				1.146,
+				0.925,
+				0.659,
+				0.141
+			],
+			"fases": [
+				"madrugada",
+				"amanhecer",
+				"dia",
+				"dia",
+				"entardecer",
+				"noite"
+			],
+			"fator_luz": [
+				0.0,
+				0.352,
+				1.0,
+				1.0,
+				0.741,
+				0.0
+			],
+			"noite_as_22h": true
+		},
+		"rotina_npc": {
+			"12.5": [
+				{
+					"atividade": "Sentar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "guarda"
+				},
+				{
+					"atividade": "Sentar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "mercador"
+				},
+				{
+					"atividade": "Sentar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "ferreiro"
+				},
+				{
+					"atividade": "Sentar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "aldeao"
+				}
+			],
+			"19.0": [
+				{
+					"atividade": "Falar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "guarda"
+				},
+				{
+					"atividade": "Falar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "mercador"
+				},
+				{
+					"atividade": "Falar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "ferreiro"
+				},
+				{
+					"atividade": "Falar",
+					"destino": [
+						0.0,
+						0.0
+					],
+					"tipo": "aldeao"
+				}
+			],
+			"23.0": [
+				{
+					"atividade": "Dormir",
+					"destino": [
+						-11.79,
+						-2.25
+					],
+					"tipo": "guarda"
+				},
+				{
+					"atividade": "Dormir",
+					"destino": [
+						11.81,
+						-1.49
+					],
+					"tipo": "mercador"
+				},
+				{
+					"atividade": "Dormir",
+					"destino": [
+						5.68,
+						-10.34
+					],
+					"tipo": "ferreiro"
+				},
+				{
+					"atividade": "Dormir",
+					"destino": [
+						-5.15,
+						-10.95
+					],
+					"tipo": "aldeao"
+				}
+			],
+			"9.0": [
+				{
+					"atividade": "Trabalhar",
+					"destino": [
+						-10.22,
+						-1.95
+					],
+					"tipo": "guarda"
+				},
+				{
+					"atividade": "Trabalhar",
+					"destino": [
+						10.22,
+						-1.29
+					],
+					"tipo": "mercador"
+				},
+				{
+					"atividade": "Trabalhar",
+					"destino": [
+						4.91,
+						-8.94
+					],
+					"tipo": "ferreiro"
+				},
+				{
+					"atividade": "Trabalhar",
+					"destino": [
+						-4.47,
+						-9.5
+					],
+					"tipo": "aldeao"
+				}
+			],
+			"metros_andados": 2.58
+		},
+		"save": {
+			"bau_lembrado": true,
+			"boss_lembrado": true,
+			"carregou": true,
+			"celulas": 63,
+			"dia": 4,
+			"hora": 21.5,
+			"hordas": 6,
+			"integridade_cristal_1": 45.0,
+			"migracao_v1": {
+				"carregou": true,
+				"hora": 8.0,
+				"hotbar_slots": 3,
+				"nivel": 9,
+				"ouro": 123,
+				"quest1": "done"
+			},
+			"ouro": 777,
+			"quests_iguais": true,
+			"recuperou_de_backup": true,
+			"resumo_slot": {
+				"carimbo": "2026-08-28T22:34:27",
+				"dia": 4,
+				"nivel": 1,
+				"ouro": 777,
+				"slot": 0,
+				"versao": 3
+			},
+			"salvou": true,
+			"versao": 3
+		}
+	},
+	"falhas": [],
+	"operation": "world_systems_gauntlet",
+	"schema_version": 1,
+	"status": "PASS",
+	"timestamp": "2026-08-28T22:34:05"
+}

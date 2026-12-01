@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "run_id": "m2m-cavaleiro-20260825T083746-03",
+  "status": "succeeded_with_warning",
+  "started_at": "2026-08-25T08:31:00-03:00",
+  "finished_at": "2026-08-25T08:37:46-03:00",
+  "actor": "Codex",
+  "operation": "rig_and_integrate_enemy_with_audio_cleanup",
+  "provider": "Mesh2Motion local",
+  "model": "Human skeleton template",
+  "model_revision": "Mesh2Motion commit 118791c930e2b7be48231b3b33ee87328916ca06",
+  "runtime": {
+    "mesh2motion": "Chromium 150.0.7871.46 via CDP",
+    "blender": "/usr/bin/blender 5.1.2",
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 4.7.stable.official.5b4e0cb0f"
+  },
+  "parameters": {
+    "input": "cavaleiro.glb",
+    "skeleton": "human",
+    "animations": [
+      "Death A",
+      "Hit Knockback",
+      "Idle A",
+      "Sword Attack",
+      "Walk"
+    ],
+    "export_format": "GLB"
+  },
+  "input_artifact": {
+    "path": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/assets/modelos/cavaleiro/cavaleiro.glb",
+    "bytes": 27506240,
+    "sha256": "7a88eadcc2de4bad77c8049707e34126279985b6e4c6a5f24fc74d9a36cecd04"
+  },
+  "output_artifact": {
+    "staging_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/cavaleiro-mesh2motion/exported-model.glb",
+    "promoted_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/cavaleiro/cavaleiro_rigged.glb",
+    "bytes": 32687928,
+    "sha256": "69d0abc61f9f3444b70beeb1d6b061ba3802f9c85a4aff807a4b88b8a0167351"
+  },
+  "blender_validation": {
+    "record": "/home/julianshin/Documentos/automatizacao/jogos/hero-hero-clicker/tests/blender_cavaleiro_audit.json",
+    "exit_code": 0,
+    "armatures": 1,
+    "bones": 66,
+    "skinned_meshes": 1,
+    "actions": [
+      "Death_A",
+      "Hit_Knockback",
+      "Idle_A",
+      "Sword_Attack",
+      "Walk"
+    ]
+  },
+  "godot_validation": {
+    "import_exit_code": 0,
+    "runtime_exit_code": 0,
+    "goblin_animation_player": true,
+    "goblin_skeleton": true,
+    "goblin_clips": true,
+    "cavaleiro_animation_player": true,
+    "cavaleiro_skeleton": true,
+    "cavaleiro_clips": true,
+    "enemy_defeated": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_enemy_rigs_dragon_postdocs.log",
+    "runtime_log_sha256": "548a1e859248af6bb66765e7af89ed1cfd26e88c6eb57ef008c202d13ee9c4e2",
+    "dragon_animation_player": true,
+    "dragon_skeleton": true,
+    "dragon_clips": true
+  },
+  "audio_cleanup": {
+    "changed_file": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/autoload/audio_manager.gd",
+    "behavior": "tracks SFX players and synchronously stops/frees all AudioStreamPlayer children on exit",
+    "warning_remaining": "2 ObjectDB instances remain in this postdocs run; audio lifecycle is PARTIAL"
+  },
+  "token_usage": "unavailable: local toolchain did not expose provider token counts",
+  "visual_quality": "NOT VERIFIED: same-state perceptual review remains open"
+}

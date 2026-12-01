@@ -1,0 +1,131 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (16 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | aldeao_rigged_anime_failed_100k.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | anao_rigged_anime_failed_120k.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | aldeao_rigged_anime.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | anao_rigged_anime.glb[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | blender_aldeao_lod_walk_v2.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | blender_anao_lod_walk_v2.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | prova_01_menu_inicial.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | prova_02_hud.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | prova_07_pickup.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | prova_08_ui_inventario.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | prova_09_try_again.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | prova_10_ui_try_again.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | prova_boss_vharkul.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | prova_npcs_anime_v1.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | aldeao_rigged_lod.glb[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | anao_rigged_lod.glb[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (23 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | prova_10_ui_try_again.png[39m[0m
+[   4% ] [90m[1mreimport[22m | prova_09_try_again.png[39m[0m
+[   8% ] [90m[1mreimport[22m | prova_08_ui_inventario.png[39m[0m
+[  12% ] [90m[1mreimport[22m | prova_07_pickup.png[39m[0m
+[  16% ] [90m[1mreimport[22m | prova_01_menu_inicial.png[39m[0m
+[  20% ] [90m[1mreimport[22m | blender_anao_lod_walk_v2.png[39m[0m
+[  25% ] [90m[1mreimport[22m | blender_aldeao_lod_walk_v2.png[39m[0m
+[  29% ] [90m[1mreimport[22m | anao_rigged_anime_Image_3.jpg[39m[0m
+[  33% ] [90m[1mreimport[22m | anao_rigged_anime_Image_2.jpg[39m[0m
+[  37% ] [90m[1mreimport[22m | anao_rigged_anime_Image_0.jpg[39m[0m
+[  41% ] [90m[1mreimport[22m | anao_rigged_anime_Image_1.jpg[39m[0m
+[  45% ] [90m[1mreimport[22m | prova_boss_vharkul.png[39m[0m
+[  50% ] [90m[1mreimport[22m | aldeao_rigged_anime_Image_3.jpg[39m[0m
+[  54% ] [90m[1mreimport[22m | aldeao_rigged_anime_Image_2.jpg[39m[0m
+[  58% ] [90m[1mreimport[22m | aldeao_rigged_anime_Image_0.jpg[39m[0m
+[  62% ] [90m[1mreimport[22m | aldeao_rigged_anime_Image_1.jpg[39m[0m
+[  66% ] [90m[1mreimport[22m | prova_npcs_anime_v1.png[39m[0m
+[  70% ] [90m[1mreimport[22m | aldeao_rigged_lod.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  75% ] [90m[1mreimport[22m | anao_rigged_lod.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  79% ] [90m[1mreimport[22m | anao_rigged_anime.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  83% ] [90m[1mreimport[22m | aldeao_rigged_anime.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  87% ] [90m[1mreimport[22m | anao_rigged_anime_failed_120k.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  91% ] [90m[1mreimport[22m | aldeao_rigged_anime_failed_100k.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  95% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (23 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

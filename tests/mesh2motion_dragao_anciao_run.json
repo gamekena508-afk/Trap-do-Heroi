@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "run_id": "m2m-dragao-anciao-20260825T1025-01",
+  "status": "succeeded_with_warning",
+  "started_at": "2026-08-25T09:40:00-03:00",
+  "finished_at": "2026-08-25T10:24:00-03:00",
+  "actor": "Codex",
+  "operation": "rig_and_integrate_ancient_dragon",
+  "provider": "Mesh2Motion local",
+  "model": "Dragon skeleton template",
+  "model_revision": "Mesh2Motion commit 118791c930e2b7be48231b3b33ee87328916ca06",
+  "runtime": {
+    "mesh2motion": "Chromium 150.0.7871.46 via CDP",
+    "blender": "/usr/bin/blender 5.1.2",
+    "godot": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 4.7.stable.official.5b4e0cb0f",
+    "device": "unavailable: local run did not expose GPU details"
+  },
+  "parameters": {
+    "input_original": "dragao_anciao.glb",
+    "input_staging": "dragao_anciao_decimado_clean.glb",
+    "skeleton": "dragon",
+    "workflow": ["load GLB", "Dragon template", "auto-align", "edit joints", "finish skinning", "export GLB"],
+    "animations": ["Fly Flap", "Fly Glide", "Idle", "Rest Pose", "Walk"],
+    "export_format": "GLB"
+  },
+  "input_artifact": {
+    "original_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/dragao_anciao/dragao_anciao.glb",
+    "original_bytes": 28853756,
+    "original_sha256": "7085e63c38f1bdb16bd2a709e15ce4f845105b7e667e543b8b3ed0f61d5dfa7f",
+    "staging_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/dragao-anciao-decimado/dragao_anciao_decimado_clean.glb",
+    "staging_bytes": 11383596,
+    "staging_sha256": "af6b1a5057fb41fba45ba7f478b6d22b01f27a2e9598e68bf305b1922de8eee1"
+  },
+  "output_artifact": {
+    "staging_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/staging/dragao-anciao-mesh2motion-decimado/exported-model.glb",
+    "promoted_path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/modelos/dragao_anciao/dragao_anciao_rigged.glb",
+    "bytes": 9048848,
+    "staging_sha256": "a883a42d074d0f08dd0ef38f0022d2079f7c935f1aedc18afae39f3b749f3af7",
+    "promoted_sha256": "a883a42d074d0f08dd0ef38f0022d2079f7c935f1aedc18afae39f3b749f3af7"
+  },
+  "blender_validation": {
+    "record": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/blender_dragao_anciao_audit.json",
+    "exit_code": 0,
+    "armatures": 1,
+    "bones": 99,
+    "skinned_meshes": 1,
+    "actions": ["Fly_Flap", "Fly_Glide", "Idle", "Rest_Pose", "Walk"],
+    "non_zero_deformation": ["Fly_Flap", "Fly_Glide", "Idle", "Rest_Pose", "Walk"]
+  },
+  "godot_validation": {
+    "import_command": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "import_exit_code": 0,
+    "runtime_command": "HERO_AUTOPLAY=1 /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3",
+    "runtime_exit_code": 0,
+    "boss_variant": "vharkul",
+    "boss_animation_player": true,
+    "boss_skeleton": true,
+    "boss_clips": true,
+    "boss_upright": true,
+    "hero_rig": true,
+    "goblin_rig": true,
+    "cavaleiro_rig": true,
+    "young_dragon_rig": true,
+    "enemy_defeated": true,
+    "pickup_collected": true,
+    "save_load": true,
+    "loop_complete": true,
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_dragon_ancient_postrig.log",
+    "import_log_sha256": "7f302015221a927bd8452274495b55e7e1d9f2e3677ac0076bbd1ca2e5fa2d7a",
+    "runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_dragao_anciao_postrig.log",
+    "runtime_log_sha256": "073ad11da71fa17e983cdcf25d408ff048e670f7f4bf1c6792a74a2661fed03e"
+  },
+  "promotion_decision": {
+    "promoted": true,
+    "original_overwritten": false,
+    "reason": "Blender deformation and Godot import/runtime contracts passed"
+  },
+  "warnings": [
+    "AAA visual quality is NOT VERIFIED; this record proves technical rigging and integration only",
+    "Two earlier local Mesh2Motion attempts hung during GPU readback before this successful staged export"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

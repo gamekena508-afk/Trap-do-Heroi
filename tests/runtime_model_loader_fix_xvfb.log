@@ -1,0 +1,157 @@
+WorkerThreadPool: 16 threads, 4 max low-priority.
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Accessibility: AccessKit driver loaded.
+Xshape 1.1 detected.
+Xinerama 1.1 detected.
+Xrandr 1.6 detected.
+Xrender 0.11 detected.
+Xinput 2.2 detected.
+XInput: Refreshing devices.
+XInput: No touch devices found.
+Input method started.
+Detecting GPUs, set DRI_PRIME in the environment to override GPU detection logic.
+Only one GPU found, using default.
+Accessibility: window 0 adapter created.
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+XcursorGetTheme could not get cursor theme
+Failed loading custom cursor: crossed_circle
+DBus 1.16.2 detected.
+FreeDesktopScreenSaver: Acquired screensaver inhibition cookie: 13181
+Using "default" pen tablet driver...
+Shader 'CanvasSdfShaderGLES3' SHA256: 63a50a898dd1fb0395f1ad092a147c60f36ce5c971c12201b785522f2b9a8716
+Shader 'SkeletonShaderGLES3' SHA256: 94699f308354b50227364b9f31c48c01b3e855c9acf0c94b04dddd2c3b1994d8
+Shader 'ParticlesShaderGLES3' SHA256: 53df2341349e3b9e1565f068786b8cfbfdb864d980abe9c91a90a7e76a6cd770
+Shader 'ParticlesCopyShaderGLES3' SHA256: 4cfddaddf522a04588425457ee83829d242f974e6fd40e41fa481e7806eeabdc
+Shader 'CopyShaderGLES3' SHA256: d3b24da28b24ce963548f8d59378948b504526912a263949416fa4911c814c94
+Shader 'CubemapFilterShaderGLES3' SHA256: 98b9cbaffd9faa1f1241aeffef2d52411fc4523ae1c3a404ee68025d99072a57
+Shader 'GlowShaderGLES3' SHA256: 66b6a6eab4a7a3919cd8a9d4a860ac44778700a6eb4a3fd3ed3bf052b40a1471
+Shader 'PostShaderGLES3' SHA256: 7e1adbd42b8de308dae844873f6df4004b08a5add62196efe25253e4ef79b807
+Shader 'FeedShaderGLES3' SHA256: 6009d9b23a81285c7f3b1bfa2f3e60bfaf42a41caca85bcda3170154078d8ad3
+Shader 'CanvasShaderGLES3' SHA256: 6a490de55421b278c0f90654c9a148465069f4c696a0e2e0ea12ec79102c13ab
+Shader 'CanvasOcclusionShaderGLES3' SHA256: 6dcae1217401daf7ac5c33918e0424d27b2d9339626fb89ffa3dc1f2541c310e
+Shader 'SceneShaderGLES3' SHA256: ab62c10510596cf19d2b59ca938ec43af2992386a484aba277e01abdfe569545
+Shader 'SkyShaderGLES3' SHA256: 8b1d66d6c39bcd955aa6c39630bc9051e4d33c9b5ec74cbebcdeb4f5a5bd15b3
+Shader 'TexBlitShaderGLES3' SHA256: b2163dd1391d14ed59007f92d20e96cff9bd74b7ee8ccb4130930a0a74a3f40c
+OpenGL API 4.6 (Core Profile) Mesa 26.1.3-arch3.1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 22.1.6, 256 bits)
+PulseAudio 17.0.0 detected.
+PulseAudio: context other
+PulseAudio: context other
+PulseAudio: context other
+PulseAudio: context ready
+PulseAudio: Detecting channels for device: auto_null
+PulseAudio: detected 2 output channels
+PulseAudio: audio buffer frames: 512 calculated output latency: 11ms
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 3472268009
+EDITOR API HASH: 2212757246
+SceneTreeFTI: traversal method DEFAULT
+Loading resource: res://scripts/autoload/event_bus.gd remapped: res://scripts/autoload/event_bus.gd
+Completed load for: 'res://scripts/autoload/event_bus.gd' remapped 'res://scripts/autoload/event_bus.gd' at thread -1
+Loading resource: res://scripts/autoload/item_db.gd remapped: res://scripts/autoload/item_db.gd
+Completed load for: 'res://scripts/autoload/item_db.gd' remapped 'res://scripts/autoload/item_db.gd' at thread -1
+Loading resource: res://scripts/autoload/inventory_manager.gd remapped: res://scripts/autoload/inventory_manager.gd
+Completed load for: 'res://scripts/autoload/inventory_manager.gd' remapped 'res://scripts/autoload/inventory_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/enemy_db.gd remapped: res://scripts/autoload/enemy_db.gd
+Completed load for: 'res://scripts/autoload/enemy_db.gd' remapped 'res://scripts/autoload/enemy_db.gd' at thread -1
+Loading resource: res://scripts/autoload/save_manager.gd remapped: res://scripts/autoload/save_manager.gd
+Completed load for: 'res://scripts/autoload/save_manager.gd' remapped 'res://scripts/autoload/save_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/ui_manager.gd remapped: res://scripts/autoload/ui_manager.gd
+Completed load for: 'res://scripts/autoload/ui_manager.gd' remapped 'res://scripts/autoload/ui_manager.gd' at thread -1
+Loading resource: res://scripts/autoload/fx.gd remapped: res://scripts/autoload/fx.gd
+Completed load for: 'res://scripts/autoload/fx.gd' remapped 'res://scripts/autoload/fx.gd' at thread -1
+Loading resource: res://scripts/autoload/debug_shots.gd remapped: res://scripts/autoload/debug_shots.gd
+Completed load for: 'res://scripts/autoload/debug_shots.gd' remapped 'res://scripts/autoload/debug_shots.gd' at thread -1
+Loaded system CA certificates
+Loading resource: res://scenes/menu.tscn remapped: res://scenes/menu.tscn
+Loading resource: res://scripts/menu.gd remapped: res://scripts/menu.gd
+Completed load for: 'res://scripts/menu.gd' remapped 'res://scripts/menu.gd' at thread -1
+Completed load for: 'res://scenes/menu.tscn' remapped 'res://scenes/menu.tscn' at thread -1
+Loading resource: res://scripts/vila.gd remapped: res://scripts/vila.gd
+Completed load for: 'res://scripts/vila.gd' remapped 'res://scripts/vila.gd' at thread -1
+Loading resource: res://assets/referencias/logo.png remapped: res://assets/referencias/logo.png
+Loading resource: res://.godot/imported/logo.png-c71e3dc62e64fd211c3220790219c0a2.ctex remapped: res://.godot/imported/logo.png-c71e3dc62e64fd211c3220790219c0a2.ctex
+Completed load for: 'res://assets/referencias/logo.png' remapped 'res://assets/referencias/logo.png' at thread -1
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_01_menu_inicial.png
+Loading resource: res://scenes/vila.tscn remapped: res://scenes/vila.tscn
+Completed load for: 'res://scenes/vila.tscn' remapped 'res://scenes/vila.tscn' at thread -1
+Loading resource: res://scripts/npc.gd remapped: res://scripts/npc.gd
+Completed load for: 'res://scripts/npc.gd' remapped 'res://scripts/npc.gd' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Loading resource: res://assets/modelos/aldeao/aldeao_0.jpg remapped: res://assets/modelos/aldeao/aldeao_0.jpg
+Loading resource: res://.godot/imported/aldeao_0.jpg-0888cfd76b4402228015765706c5a0a7.ctex remapped: res://.godot/imported/aldeao_0.jpg-0888cfd76b4402228015765706c5a0a7.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_0.jpg' remapped 'res://assets/modelos/aldeao/aldeao_0.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_1.jpg remapped: res://assets/modelos/aldeao/aldeao_1.jpg
+Loading resource: res://.godot/imported/aldeao_1.jpg-37a3629bc86b9fecadbc88b8d5c1b1e5.ctex remapped: res://.godot/imported/aldeao_1.jpg-37a3629bc86b9fecadbc88b8d5c1b1e5.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_1.jpg' remapped 'res://assets/modelos/aldeao/aldeao_1.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_3.jpg remapped: res://assets/modelos/aldeao/aldeao_3.jpg
+Loading resource: res://.godot/imported/aldeao_3.jpg-7be27348aa1bc2aab4903c9f17baea5b.ctex remapped: res://.godot/imported/aldeao_3.jpg-7be27348aa1bc2aab4903c9f17baea5b.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_3.jpg' remapped 'res://assets/modelos/aldeao/aldeao_3.jpg' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao_2.jpg remapped: res://assets/modelos/aldeao/aldeao_2.jpg
+Loading resource: res://.godot/imported/aldeao_2.jpg-a56899bfe432006d553f60fde5165e0d.ctex remapped: res://.godot/imported/aldeao_2.jpg-a56899bfe432006d553f60fde5165e0d.ctex
+Completed load for: 'res://assets/modelos/aldeao/aldeao_2.jpg' remapped 'res://assets/modelos/aldeao/aldeao_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/anao/anao.glb remapped: res://assets/modelos/anao/anao.glb
+Loading resource: res://.godot/imported/anao.glb-1bfeedffe93eb368d88684315bbb86c8.scn remapped: res://.godot/imported/anao.glb-1bfeedffe93eb368d88684315bbb86c8.scn
+Loading resource: res://assets/modelos/anao/anao_0.jpg remapped: res://assets/modelos/anao/anao_0.jpg
+Loading resource: res://.godot/imported/anao_0.jpg-f388a29d22af2eef6d524bf42c7421f4.ctex remapped: res://.godot/imported/anao_0.jpg-f388a29d22af2eef6d524bf42c7421f4.ctex
+Completed load for: 'res://assets/modelos/anao/anao_0.jpg' remapped 'res://assets/modelos/anao/anao_0.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_1.jpg remapped: res://assets/modelos/anao/anao_1.jpg
+Loading resource: res://.godot/imported/anao_1.jpg-b27991fdb2e57920889512ace0be98fb.ctex remapped: res://.godot/imported/anao_1.jpg-b27991fdb2e57920889512ace0be98fb.ctex
+Completed load for: 'res://assets/modelos/anao/anao_1.jpg' remapped 'res://assets/modelos/anao/anao_1.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_3.jpg remapped: res://assets/modelos/anao/anao_3.jpg
+Loading resource: res://.godot/imported/anao_3.jpg-efd85cb185b3b8de90a4863a547509b4.ctex remapped: res://.godot/imported/anao_3.jpg-efd85cb185b3b8de90a4863a547509b4.ctex
+Completed load for: 'res://assets/modelos/anao/anao_3.jpg' remapped 'res://assets/modelos/anao/anao_3.jpg' at thread -1
+Loading resource: res://assets/modelos/anao/anao_2.jpg remapped: res://assets/modelos/anao/anao_2.jpg
+Loading resource: res://.godot/imported/anao_2.jpg-78cb43b387fbe781fd100e45e62511f2.ctex remapped: res://.godot/imported/anao_2.jpg-78cb43b387fbe781fd100e45e62511f2.ctex
+Completed load for: 'res://assets/modelos/anao/anao_2.jpg' remapped 'res://assets/modelos/anao/anao_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/anao/anao.glb' remapped 'res://assets/modelos/anao/anao.glb' at thread -1
+Loading resource: res://assets/modelos/aldeao/aldeao.glb remapped: res://assets/modelos/aldeao/aldeao.glb
+Loading resource: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn remapped: res://.godot/imported/aldeao.glb-24a4dd27551daf308c81532099c26ff9.scn
+Completed load for: 'res://assets/modelos/aldeao/aldeao.glb' remapped 'res://assets/modelos/aldeao/aldeao.glb' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca.glb remapped: res://assets/modelos/vaca/vaca.glb
+Loading resource: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn remapped: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn
+Loading resource: res://assets/modelos/vaca/vaca_0.jpg remapped: res://assets/modelos/vaca/vaca_0.jpg
+Loading resource: res://.godot/imported/vaca_0.jpg-ca540a43d860fcac3c9f8271ba1bdc95.ctex remapped: res://.godot/imported/vaca_0.jpg-ca540a43d860fcac3c9f8271ba1bdc95.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_0.jpg' remapped 'res://assets/modelos/vaca/vaca_0.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_1.jpg remapped: res://assets/modelos/vaca/vaca_1.jpg
+Loading resource: res://.godot/imported/vaca_1.jpg-57faabcdceb3368fa761582bab6582ad.ctex remapped: res://.godot/imported/vaca_1.jpg-57faabcdceb3368fa761582bab6582ad.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_1.jpg' remapped 'res://assets/modelos/vaca/vaca_1.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_3.jpg remapped: res://assets/modelos/vaca/vaca_3.jpg
+Loading resource: res://.godot/imported/vaca_3.jpg-7997415556f7ea11842e18d816fb3318.ctex remapped: res://.godot/imported/vaca_3.jpg-7997415556f7ea11842e18d816fb3318.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_3.jpg' remapped 'res://assets/modelos/vaca/vaca_3.jpg' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca_2.jpg remapped: res://assets/modelos/vaca/vaca_2.jpg
+Loading resource: res://.godot/imported/vaca_2.jpg-bbb85927500b11af724f6f9736e222bb.ctex remapped: res://.godot/imported/vaca_2.jpg-bbb85927500b11af724f6f9736e222bb.ctex
+Completed load for: 'res://assets/modelos/vaca/vaca_2.jpg' remapped 'res://assets/modelos/vaca/vaca_2.jpg' at thread -1
+Completed load for: 'res://assets/modelos/vaca/vaca.glb' remapped 'res://assets/modelos/vaca/vaca.glb' at thread -1
+Loading resource: res://assets/modelos/vaca/vaca.glb remapped: res://assets/modelos/vaca/vaca.glb
+Loading resource: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn remapped: res://.godot/imported/vaca.glb-0a66523a4b0241f7cbcc2e5ae1c4981e.scn
+Completed load for: 'res://assets/modelos/vaca/vaca.glb' remapped 'res://assets/modelos/vaca/vaca.glb' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged.glb remapped: res://assets/modelos/heroi/heroi_rigged.glb
+Loading resource: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn remapped: res://.godot/imported/heroi_rigged.glb-0edaaa961b18dea196d360757fdac143.scn
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_1.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex remapped: res://.godot/imported/heroi_rigged_Image_1.jpg-f37ab3f7d17ba1f76553b6136980e2ec.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_1.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_0.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex remapped: res://.godot/imported/heroi_rigged_Image_0.jpg-81c1a1234826888bb0c491dd66ee4e7d.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_0.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_2.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex remapped: res://.godot/imported/heroi_rigged_Image_2.jpg-a90292a52f8e926007752652cc2f7b86.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_2.jpg' at thread -1
+Loading resource: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg remapped: res://assets/modelos/heroi/heroi_rigged_Image_3.jpg
+Loading resource: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex remapped: res://.godot/imported/heroi_rigged_Image_3.jpg-0542568d9ea86f850d93e2623d4c9add.ctex
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' remapped 'res://assets/modelos/heroi/heroi_rigged_Image_3.jpg' at thread -1
+Completed load for: 'res://assets/modelos/heroi/heroi_rigged.glb' remapped 'res://assets/modelos/heroi/heroi_rigged.glb' at thread -1
+Loading resource: res://scripts/ui/hud.gd remapped: res://scripts/ui/hud.gd
+Completed load for: 'res://scripts/ui/hud.gd' remapped 'res://scripts/ui/hud.gd' at thread -1
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_02_hud.png
+[autoplay] rig: animation_player=true clips=true hand_attachment=true
+[prova] /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_03_vila.png

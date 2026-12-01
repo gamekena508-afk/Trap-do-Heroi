@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/arco_elfico.glb",
+  "saida": "tools/neural_staging/preparado/arco_elfico.glb",
+  "orcamento_faces": 1800,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.2,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 211874,
+    "faces": 342928,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 13371008,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 19663,
+    "faces": 7801,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 879332,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 97.73,
+  "reducao_bytes_pct": 93.42
+}

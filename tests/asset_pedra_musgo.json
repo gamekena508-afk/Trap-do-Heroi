@@ -1,0 +1,48 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/pedra_musgo.glb",
+  "saida": "tools/neural_staging/preparado/pedra_musgo.glb",
+  "orcamento_faces": 1500,
+  "lado_textura": 512,
+  "altura_alvo_m": 1.4,
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 292138,
+    "faces": 499706,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 16603064
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 12508,
+    "faces": 2544,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 343128
+  },
+  "reducao_faces_pct": 99.49,
+  "reducao_bytes_pct": 97.93
+}

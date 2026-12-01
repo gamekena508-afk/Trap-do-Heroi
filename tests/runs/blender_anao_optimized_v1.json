@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "operation": "audit_rigged_humanoid_glb",
+  "status": "passed_static_and_deformation",
+  "runtime": "Blender 5.1.2",
+  "input": {
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tools/optimized-staging/anao_clean_v1/anao_rigged_optimized.glb",
+    "bytes": 8324532,
+    "sha256": "1365186dd1d75f9c0a050de6a9e73bc1d12405f1cf6f5877f62cdec1755c1a95"
+  },
+  "rig": {
+    "armatures": 1,
+    "bones": 56,
+    "mesh_objects": 2,
+    "skinned_meshes": [
+      "Mesh_0"
+    ],
+    "actions": [
+      "Greeting",
+      "Idle_A",
+      "Idle_Talking",
+      "Jog",
+      "Walk"
+    ]
+  },
+  "deformation": {
+    "Idle_A": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 75.0,
+      "sample_frame": 38,
+      "max_vertex_delta": 0.008210845132436972,
+      "non_zero": true
+    },
+    "Walk": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 40.0,
+      "sample_frame": 20,
+      "max_vertex_delta": 0.7069717963394747,
+      "non_zero": true
+    },
+    "Jog": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 28.0,
+      "sample_frame": 14,
+      "max_vertex_delta": 1.6365907584774877,
+      "non_zero": true
+    },
+    "Idle_Talking": {
+      "present": true,
+      "frame_start": 0.0,
+      "frame_end": 88.0,
+      "sample_frame": 44,
+      "max_vertex_delta": 0.14841884649549053,
+      "non_zero": true
+    },
+    "Greeting": {
+      "present": true,
+      "frame_start": 1.0,
+      "frame_end": 116.0,
+      "sample_frame": 58,
+      "max_vertex_delta": 0.8170131396589767,
+      "non_zero": true
+    }
+  },
+  "render": {
+    "action": "Walk",
+    "path": "/home/julianshin/Documentos/automatiza\u00e7\u00e3o/jogos/hero-hero-clicker/tests/runs/blender_anao_optimized_walk_v1.png",
+    "width": 720,
+    "height": 900
+  },
+  "warnings": [
+    "Numerical deformation does not replace visual shoulder, hip, knee, hand, and beard inspection."
+  ]
+}

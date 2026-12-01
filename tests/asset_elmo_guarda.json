@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/elmo_guarda.glb",
+  "saida": "tools/neural_staging/preparado/elmo_guarda.glb",
+  "orcamento_faces": 1200,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.3,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 279603,
+    "faces": 499968,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 16423268,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 7780,
+    "faces": 2335,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 332720,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.53,
+  "reducao_bytes_pct": 97.97
+}

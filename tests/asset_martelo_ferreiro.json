@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/martelo_ferreiro.glb",
+  "saida": "tools/neural_staging/preparado/martelo_ferreiro.glb",
+  "orcamento_faces": 900,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.75,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 273234,
+    "faces": 500000,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15691196,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 11497,
+    "faces": 4460,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 539200,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.11,
+  "reducao_bytes_pct": 96.56
+}

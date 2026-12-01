@@ -1,0 +1,73 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/meshy_staging/maga_fogo/maga_fogo.glb",
+  "saida": "tools/meshy_staging/preparado/maga_fogo.glb",
+  "orcamento_faces": 18000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 1.7,
+  "base_removida": {
+    "removida": false,
+    "motivo": "silhueta sem degrau de pedestal",
+    "raio_base": 0.2642
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 159615,
+    "faces": 288652,
+    "texturas": {
+      "Image_0": [
+        2048,
+        2048
+      ],
+      "Image_1": [
+        2048,
+        2048
+      ],
+      "Image_2": [
+        2048,
+        2048
+      ],
+      "Image_3": [
+        2048,
+        2048
+      ]
+    },
+    "bytes": 16219684,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 16940,
+    "faces": 18000,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ],
+      "Image_2": [
+        1024,
+        1024
+      ],
+      "Image_3": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 1022368,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 93.76,
+  "reducao_bytes_pct": 93.7
+}

@@ -1,0 +1,70 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "assets/modelos/dragao_anciao/dragao_anciao_rigged.glb",
+  "saida": "tools/orcamento/dragao_anciao_rigged.glb",
+  "orcamento_faces": 40000,
+  "lado_textura": 1024,
+  "altura_alvo_m": 0.0,
+  "antes": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 93564,
+    "faces": 136248,
+    "texturas": {
+      "Image_0": [
+        2048,
+        2048
+      ],
+      "Image_1": [
+        2048,
+        2048
+      ],
+      "Image_2": [
+        2048,
+        2048
+      ],
+      "Image_3": [
+        2048,
+        2048
+      ]
+    },
+    "bytes": 9048848,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "depois": {
+    "objetos": 2,
+    "nomes": [
+      "Mesh_0",
+      "Icosphere"
+    ],
+    "vertices": 37096,
+    "faces": 40000,
+    "texturas": {
+      "Image_0": [
+        1024,
+        1024
+      ],
+      "Image_1": [
+        1024,
+        1024
+      ],
+      "Image_2": [
+        1024,
+        1024
+      ],
+      "Image_3": [
+        1024,
+        1024
+      ]
+    },
+    "bytes": 2848452,
+    "armaduras": 1,
+    "acoes": 5
+  },
+  "reducao_faces_pct": 70.64,
+  "reducao_bytes_pct": 68.52
+}

@@ -1,0 +1,44 @@
+name: Validar commits
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  mensagens:
+    name: Assunto do commit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validar assuntos novos
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x .githooks/validar-mensagem.sh
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+            head="${{ github.event.pull_request.head.sha }}"
+            range="${base}..${head}"
+          else
+            before="${{ github.event.before }}"
+            after="${{ github.sha }}"
+            if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then
+              range="$after"
+            else
+              range="${before}..${after}"
+            fi
+          fi
+          falhou=0
+          while IFS= read -r sha; do
+            [ -z "$sha" ] && continue
+            msg=$(git log -1 --format=%B "$sha")
+            if ! .githooks/validar-mensagem.sh "$msg"; then
+              echo "-- commit $sha" >&2
+              falhou=1
+            fi
+          done < <(git rev-list --no-merges "$range")
+          exit "$falhou"

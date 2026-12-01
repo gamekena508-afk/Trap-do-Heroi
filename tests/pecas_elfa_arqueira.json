@@ -1,0 +1,214 @@
+{
+  "operation": "separar_pecas",
+  "entrada": "tools/meshy_staging/elfa_arqueira/elfa_arqueira.glb",
+  "antes": {
+    "objetos": 1,
+    "faces": 368876,
+    "vertices": 206931
+  },
+  "pecas_soltas": 726,
+  "pecas_uteis": 592,
+  "detalhe": [
+    {
+      "nome": "Mesh_0.112",
+      "faces": 5898,
+      "vertices": 3043,
+      "dimensoes": [
+        0.096,
+        0.131,
+        0.238
+      ]
+    },
+    {
+      "nome": "Mesh_0.714",
+      "faces": 4653,
+      "vertices": 2467,
+      "dimensoes": [
+        0.102,
+        0.117,
+        0.12
+      ]
+    },
+    {
+      "nome": "Mesh_0.513",
+      "faces": 3892,
+      "vertices": 2026,
+      "dimensoes": [
+        0.089,
+        0.127,
+        0.241
+      ]
+    },
+    {
+      "nome": "Mesh_0.018",
+      "faces": 3464,
+      "vertices": 1822,
+      "dimensoes": [
+        0.151,
+        0.101,
+        0.221
+      ]
+    },
+    {
+      "nome": "Mesh_0.685",
+      "faces": 3314,
+      "vertices": 1743,
+      "dimensoes": [
+        0.154,
+        0.1,
+        0.219
+      ]
+    },
+    {
+      "nome": "Mesh_0.712",
+      "faces": 2943,
+      "vertices": 1556,
+      "dimensoes": [
+        0.099,
+        0.077,
+        0.11
+      ]
+    },
+    {
+      "nome": "Mesh_0.020",
+      "faces": 2939,
+      "vertices": 1575,
+      "dimensoes": [
+        0.217,
+        0.133,
+        0.143
+      ]
+    },
+    {
+      "nome": "Mesh_0.050",
+      "faces": 2889,
+      "vertices": 1534,
+      "dimensoes": [
+        0.107,
+        0.117,
+        0.272
+      ]
+    },
+    {
+      "nome": "Mesh_0.400",
+      "faces": 2819,
+      "vertices": 1514,
+      "dimensoes": [
+        0.214,
+        0.132,
+        0.141
+      ]
+    },
+    {
+      "nome": "Mesh_0.562",
+      "faces": 2796,
+      "vertices": 1482,
+      "dimensoes": [
+        0.107,
+        0.117,
+        0.267
+      ]
+    },
+    {
+      "nome": "Mesh_0.007",
+      "faces": 2784,
+      "vertices": 1495,
+      "dimensoes": [
+        0.1,
+        0.099,
+        0.108
+      ]
+    },
+    {
+      "nome": "Mesh_0.533",
+      "faces": 2769,
+      "vertices": 1487,
+      "dimensoes": [
+        0.05,
+        0.091,
+        0.084
+      ]
+    },
+    {
+      "nome": "Mesh_0.178",
+      "faces": 2722,
+      "vertices": 1443,
+      "dimensoes": [
+        0.052,
+        0.094,
+        0.087
+      ]
+    },
+    {
+      "nome": "Mesh_0.388",
+      "faces": 2607,
+      "vertices": 1382,
+      "dimensoes": [
+        0.119,
+        0.097,
+        0.132
+      ]
+    },
+    {
+      "nome": "Mesh_0.063",
+      "faces": 2540,
+      "vertices": 1345,
+      "dimensoes": [
+        0.129,
+        0.145,
+        0.189
+      ]
+    },
+    {
+      "nome": "Mesh_0.402",
+      "faces": 2513,
+      "vertices": 1338,
+      "dimensoes": [
+        0.085,
+        0.106,
+        0.088
+      ]
+    },
+    {
+      "nome": "Mesh_0.511",
+      "faces": 2499,
+      "vertices": 1329,
+      "dimensoes": [
+        0.129,
+        0.145,
+        0.19
+      ]
+    },
+    {
+      "nome": "Mesh_0.422",
+      "faces": 2471,
+      "vertices": 1306,
+      "dimensoes": [
+        0.117,
+        0.135,
+        0.133
+      ]
+    },
+    {
+      "nome": "Mesh_0.127",
+      "faces": 2466,
+      "vertices": 1305,
+      "dimensoes": [
+        0.133,
+        0.103,
+        0.124
+      ]
+    },
+    {
+      "nome": "Mesh_0.162",
+      "faces": 2424,
+      "vertices": 1263,
+      "dimensoes": [
+        0.115,
+        0.117,
+        0.151
+      ]
+    }
+  ],
+  "veredito": "separavel"
+}

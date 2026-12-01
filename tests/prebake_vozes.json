@@ -1,0 +1,105 @@
+{
+  "operation": "prebake_vozes_npc",
+  "endpoint": "http://127.0.0.1:8000",
+  "total": 12,
+  "gerados": [
+    {
+      "hash": "6fbef537b14a172d8a49cbfc7f517bbb",
+      "tipo": "guarda",
+      "no": "saudacao",
+      "bytes": 411180,
+      "sha256": "c75964122dd665d4eaa56b43da68f46c4faaf372e58b33d72e8113d266bff787",
+      "segundos": 8.35
+    },
+    {
+      "hash": "c3e579a6128dcec4a5970597a5648557",
+      "tipo": "guarda",
+      "no": "cristais",
+      "bytes": 522796,
+      "sha256": "b841817b1469b9dffd1acc7e92e0b0ac806db669248bd30da1b514f7787333b8",
+      "segundos": 10.28
+    },
+    {
+      "hash": "14649346344bc311b4b5255b7f3fad38",
+      "tipo": "guarda",
+      "no": "defesa",
+      "bytes": 347180,
+      "sha256": "4d260275670fd6aa55b8da68f0aa77d41d62e4cbeae6a8df96bde0752aa7d809",
+      "segundos": 4.13
+    },
+    {
+      "hash": "66862971c4e3d93437566d37d679df90",
+      "tipo": "guarda",
+      "no": "vharkul",
+      "bytes": 454764,
+      "sha256": "5991414e9bd1fd8740d0fab3d1210a57284e84e82affe7df3707110cc0c256fb",
+      "segundos": 12.38
+    },
+    {
+      "hash": "5640c94a68d30cefc24adc41873e6212",
+      "tipo": "guarda",
+      "no": "aviso_nivel",
+      "bytes": 463084,
+      "sha256": "d9d1a77929526e15221b71ff9f29038a764d46214d9787a1c3fbcd827080107f",
+      "segundos": 8.91
+    },
+    {
+      "hash": "3556e8b87acca718d683431e10506551",
+      "tipo": "mercador",
+      "no": "saudacao",
+      "bytes": 420908,
+      "sha256": "d873dec21fa01f35a284c75bd0e54349ec72a9e07d2eca6c1b6bb049bdd726e5",
+      "segundos": 8.47
+    },
+    {
+      "hash": "4f84b706a901a8847607f45cb3639db3",
+      "tipo": "mercador",
+      "no": "historia",
+      "bytes": 490348,
+      "sha256": "feb3f96a392884f53bf1006c3ce7b9c267f352847ad85dcc3acde4d2410cfaa2",
+      "segundos": 11.38
+    },
+    {
+      "hash": "7f44ef8888769d11d95532637ebc2636",
+      "tipo": "mercador",
+      "no": "duvida",
+      "bytes": 273452,
+      "sha256": "fff6405f96fef5135b25895b938882c64daa86b513da3fbd985ec4010335deaa",
+      "segundos": 4.28
+    },
+    {
+      "hash": "00a839341ea1b665f0e713b0babfb0f4",
+      "tipo": "ferreiro",
+      "no": "saudacao",
+      "bytes": 287276,
+      "sha256": "dc4346f2ee495f309d06fe9d99535c21a3fca3e8c258907d97ad14b6fd619167",
+      "segundos": 6.3
+    },
+    {
+      "hash": "9d5c21d4f3824f278dc570dcd7a5d143",
+      "tipo": "ferreiro",
+      "no": "minerio",
+      "bytes": 413740,
+      "sha256": "4931db3c0711c3af2682f94c40b1478adee02db8a91faef4914451b57dcd5f07",
+      "segundos": 10.02
+    },
+    {
+      "hash": "177ef0a37cb5a4cba10efc9bc30ba0f8",
+      "tipo": "aldeao",
+      "no": "saudacao",
+      "bytes": 404268,
+      "sha256": "8e2f1170369203cec3331785e2332f03593b1be51842ec69c8245fff76eac105",
+      "segundos": 11.97
+    },
+    {
+      "hash": "498504853eef7b77716d63ed989f2165",
+      "tipo": "aldeao",
+      "no": "noite",
+      "bytes": 293932,
+      "sha256": "c48547e9a313782c66267205dc785b33d5284e5940f403338202730de1130984",
+      "segundos": 5.93
+    }
+  ],
+  "reaproveitados": [],
+  "falhas": []
+}

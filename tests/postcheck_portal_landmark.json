@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "run_id": "postcheck-portal-landmark-20260825T1125-02",
+  "status": "passed_with_warning",
+  "actor": "Codex",
+  "operation": "same_state_visual_landmark_recheck",
+  "changed_file": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/scripts/floresta.gd",
+  "change": "Replaced the overexposed portal disk with a restrained emissive torus and translucent core.",
+  "commands": {
+    "import": "/home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --headless --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --editor --quit --rendering-method gl_compatibility --rendering-driver opengl3",
+    "visual_runtime": "HERO_AUTOPLAY=1 xvfb-run -a /home/julianshin/Apps/Godot_v4.7-stable_linux.x86_64 --path /home/julianshin/Documentos/automatização/jogos/hero-hero-clicker --rendering-method gl_compatibility --rendering-driver opengl3"
+  },
+  "exit_codes": {
+    "import": 0,
+    "visual_runtime": 0
+  },
+  "observed": {
+    "forest_capture": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_05_floresta.png",
+    "forest_capture_sha256": "332745125588b8834d5bc1eb5198ef1e4ff3676b3881e0cdc0db39186911e58c",
+    "combat_capture": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/prova_06_combate.png",
+    "combat_capture_sha256": "b87d9a815ea9582dbfedb323a4c20496f353fb8e952cb4a0f2a51cebb40f7046",
+    "portal_collision_preserved": true,
+    "hero_upright": true,
+    "boss_rig_checkpoint": true,
+    "loop_complete": true
+  },
+  "artifacts": {
+    "import_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/import_portal_landmark_final.log",
+    "import_log_sha256": "bf7ca739da9fa9e88a4b30af608c60fceb0598befd502e037c49e897f8964bae",
+    "visual_runtime_log": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/tests/runtime_portal_landmark_final_xvfb.log",
+    "visual_runtime_log_sha256": "6748fa36898e67d096ad1f45c9241c16b2effe4c1ba167a047033c1625b4a7bb"
+  },
+  "warnings": [
+    "Visual runtime used Mesa llvmpipe under Xvfb and reported unsupported V-Sync",
+    "Independent AAA perceptual approval remains NOT VERIFIED"
+  ],
+  "token_usage": "unavailable: local toolchain did not expose provider token counts"
+}

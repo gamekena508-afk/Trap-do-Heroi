@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "tpose_aldeao_20260825T193445-0300",
+  "operation": "character_tpose_reference_generation",
+  "status": "succeeded_staging_not_promoted",
+  "started_at": "unavailable",
+  "ended_at": "2026-08-25T19:34:45.618120938-03:00",
+  "duration_seconds": "unavailable",
+  "actor": "Codex",
+  "provider": "local ChatGPT Proxy",
+  "model": "chatgpt/image",
+  "model_revision": "unavailable",
+  "runtime": "node generate-project-images/scripts/generate-image.mjs",
+  "device": "remote provider via localhost proxy",
+  "parameters": {
+    "reference_count": 2,
+    "pose": "front orthographic symmetrical T-pose",
+    "accessories": "none",
+    "promotion": false
+  },
+  "inputs": [
+    {
+      "path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/referencias/aldeao_tpose.png",
+      "sha256": "e34dedb54a38d5b8886e8f712775733c5ec0ade4a1534b329c2743394e70bf3c"
+    },
+    {
+      "path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/referencias/heroi_tpose_anime.png",
+      "sha256": "a03b8e97d86572d8c4f55a45405fcf3d100d33e4da59baafb1d01de1630bb459"
+    }
+  ],
+  "output": {
+    "path": "/home/julianshin/Documentos/automatização/jogos/hero-hero-clicker/assets/referencias/staging/aldeao_tpose_clean_v1.png",
+    "mime": "image/png",
+    "bytes": 1105251,
+    "dimensions": "1086x1448",
+    "sha256": "6d97030dcc77e2f08962aeae061d831d235943d6d7a0a69159a0fc649f94ef01"
+  },
+  "token_usage": "unavailable: provider did not return token counts",
+  "warnings": [
+    "Visual staging candidate only; Meshy generation and deformation validation have not run."
+  ]
+}

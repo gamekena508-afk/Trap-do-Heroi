@@ -1,0 +1,55 @@
+{
+  "operation": "preparar_asset_neural4d",
+  "entrada": "tools/neural_staging/chapeu_palha.glb",
+  "saida": "tools/neural_staging/preparado/chapeu_palha.glb",
+  "orcamento_faces": 900,
+  "lado_textura": 512,
+  "altura_alvo_m": 0.22,
+  "base_removida": {
+    "removida": false
+  },
+  "antes": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 276484,
+    "faces": 499758,
+    "texturas": {
+      "Image_0": [
+        4096,
+        4096
+      ],
+      "Image_1": [
+        4096,
+        4096
+      ]
+    },
+    "bytes": 15646076,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "depois": {
+    "objetos": 1,
+    "nomes": [
+      "Mesh_0"
+    ],
+    "vertices": 6770,
+    "faces": 1372,
+    "texturas": {
+      "Image_0": [
+        512,
+        512
+      ],
+      "Image_1": [
+        512,
+        512
+      ]
+    },
+    "bytes": 208452,
+    "armaduras": 0,
+    "acoes": 0
+  },
+  "reducao_faces_pct": 99.73,
+  "reducao_bytes_pct": 98.67
+}
