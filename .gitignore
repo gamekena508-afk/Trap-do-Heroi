@@ -1,0 +1,41 @@
+# Cache do editor Godot — reconstruído no primeiro import.
+.godot/
+*.import.tmp
+
+# ------------------------------------------------------------------ SEGURANÇA
+# `tools/mesh2motion-app/` é app de terceiro, vendorizado, e o bundle
+# `dist/assets/offline-*.js` contém CHAVES DE API (`nvapi-...`) encontradas na
+# varredura de 2026-08-26. Não sobe. Quem precisar do rigger clona o upstream.
+tools/mesh2motion-app/
+
+# Staging de geração: material bruto, pesado e reproduzível pelos scripts.
+tools/neural_staging/
+tools/meshy_staging/
+tools/mesh2motion-staging/
+
+# Quarentena: histórico interno, não faz parte do produto.
+_quarantine/
+
+# Segredos, sempre.
+.env
+*.env
+*.key
+*.pem
+*token*
+*secret*
+*credential*
+
+# Sistema
+*.tmp
+*~
+.DS_Store
+
+# Intermediários de rig e decimação: reproduzíveis pelos scripts em tools/,
+# não são o produto. ~163 MB que não ajudam quem clona.
+tests/staging/
+
+.contract-backup/
+*.local.log
+tools/trap_migracao_inicial.py
+tools/trap_migracao_final.py
+tools/trap_migracao_save.py

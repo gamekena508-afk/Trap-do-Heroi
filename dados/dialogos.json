@@ -1,0 +1,359 @@
+{
+	"_formato": 1,
+	"_nota": "Texto fora do código. Cada nó tem texto, opções e condições opcionais.",
+	"guarda": {
+		"nome": "Guarda Rui",
+		"voz": "guarda",
+		"raiz": "saudacao",
+		"nos": {
+			"saudacao": {
+				"texto": "Alto lá. Ah, é você — o do cabelo de fogo. Carvalho anda mal dormida desde que os cristais começaram a piscar.",
+				"opcoes": [
+					{
+						"texto": "...",
+						"ir": "pos_vharkul",
+						"se": {
+							"ato_min": 4
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_confronto",
+						"se": {
+							"ato_min": 3
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_descoberta",
+						"se": {
+							"ato_min": 2
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_ameaca",
+						"se": {
+							"ato_min": 1
+						}
+					},
+					{
+						"texto": "O que há com os cristais?",
+						"ir": "cristais"
+					},
+					{
+						"texto": "Quem é Vharkul?",
+						"ir": "vharkul"
+					},
+					{
+						"texto": "Tem trabalho pra mim?",
+						"acao": "servico"
+					},
+					{
+						"texto": "Depois a gente conversa.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"cristais": {
+				"texto": "Cinco cristais cercam a vila. Enquanto estiverem acesos, monstro nenhum passa da cerca. Quando um apaga, a noite entra junto.",
+				"opcoes": [
+					{
+						"texto": "E se um apagar?",
+						"ir": "defesa"
+					},
+					{
+						"texto": "Entendi.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"defesa": {
+				"texto": "Aí a gente luta. Você luta melhor que eu, então reze pra estar acordado quando acontecer.",
+				"opcoes": [
+					{
+						"texto": "Pode contar comigo.",
+						"acao": "fechar"
+					},
+					{
+						"texto": "Voltar.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"vharkul": {
+				"texto": "O Dragão Ancião. Dorme ao sul, para além da floresta. Foi ele que rachou o primeiro cristal, dizem os velhos.",
+				"opcoes": [
+					{
+						"texto": "Vou atrás dele.",
+						"ir": "aviso_nivel",
+						"se": {
+							"nivel_min": 5
+						}
+					},
+					{
+						"texto": "Ainda não estou pronto.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"aviso_nivel": {
+				"texto": "Você tem cara de quem aguenta. Leve poções. Muitas.",
+				"opcoes": [
+					{
+						"texto": "Certo.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_ameaca": {
+				"texto": "Você limpou o que chegava perto da cerca. A vila dorme melhor.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_descoberta": {
+				"texto": "Um cristal rachou. Ninguém aqui sabe consertar — nunca precisou.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_confronto": {
+				"texto": "Se você vai mesmo descer até ele, leve o que puder carregar.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_vharkul": {
+				"texto": "Dizem que você matou a coisa. Eu não durmo melhor por isso.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			}
+		}
+	},
+	"mercador": {
+		"nome": "Mercador Tobi",
+		"voz": "mercador",
+		"raiz": "saudacao",
+		"nos": {
+			"saudacao": {
+				"texto": "Entra, entra! Tenho poção, tenho corda, tenho história. As três pelo preço de duas.",
+				"opcoes": [
+					{
+						"texto": "...",
+						"ir": "pos_vharkul",
+						"se": {
+							"ato_min": 4
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_ameaca",
+						"se": {
+							"ato_min": 1
+						}
+					},
+					{
+						"texto": "Quero ver a loja.",
+						"acao": "servico"
+					},
+					{
+						"texto": "Que história é essa?",
+						"ir": "historia"
+					},
+					{
+						"texto": "Fica pra próxima.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"historia": {
+				"texto": "Um caçador voltou da floresta jurando que as árvores andam de noite. Voltou sem a mochila, veja você. Cliente perdido.",
+				"opcoes": [
+					{
+						"texto": "Você acredita nele?",
+						"ir": "duvida"
+					},
+					{
+						"texto": "Voltar.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"duvida": {
+				"texto": "Acredito em ouro. Mas ando fechando cedo, por via das dúvidas.",
+				"opcoes": [
+					{
+						"texto": "Justo.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_ameaca": {
+				"texto": "Com a estrada mais calma eu volto a viajar. Preço cai.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_vharkul": {
+				"texto": "Vou levar essa história pra três vilas. Você vira lenda barata.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			}
+		}
+	},
+	"ferreiro": {
+		"nome": "Ferreiro Brunno",
+		"voz": "ferreiro",
+		"raiz": "saudacao",
+		"nos": {
+			"saudacao": {
+				"texto": "Traga metal e eu trago o gume. Traga só conversa e eu trago o martelo.",
+				"opcoes": [
+					{
+						"texto": "...",
+						"ir": "pos_vharkul",
+						"se": {
+							"ato_min": 4
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_confronto",
+						"se": {
+							"ato_min": 3
+						}
+					},
+					{
+						"texto": "Quero forjar.",
+						"acao": "servico"
+					},
+					{
+						"texto": "De onde vem esse minério?",
+						"ir": "minerio"
+					},
+					{
+						"texto": "Volto depois.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"minerio": {
+				"texto": "Da montanha a oeste. Antes eu ia sozinho. Agora nem com escolta — tem coisa cavando lá dentro.",
+				"opcoes": [
+					{
+						"texto": "Eu posso buscar.",
+						"acao": "servico"
+					},
+					{
+						"texto": "Voltar.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"pos_confronto": {
+				"texto": "Leve ferro, não bravata. Ferro eu tenho.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_vharkul": {
+				"texto": "Reforjei a lâmina da guarda com o que sobrou lá embaixo. Pesa diferente.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			}
+		}
+	},
+	"aldeao": {
+		"nome": "Aldeão",
+		"voz": "aldeao",
+		"raiz": "saudacao",
+		"nos": {
+			"saudacao": {
+				"texto": "Belo dia em Carvalho. Aproveite enquanto o sol está alto — de noite a gente tranca tudo.",
+				"opcoes": [
+					{
+						"texto": "...",
+						"ir": "pos_vharkul",
+						"se": {
+							"ato_min": 4
+						}
+					},
+					{
+						"texto": "...",
+						"ir": "pos_descoberta",
+						"se": {
+							"ato_min": 2
+						}
+					},
+					{
+						"texto": "Por que trancam?",
+						"ir": "noite"
+					},
+					{
+						"texto": "Bom dia pra você.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"noite": {
+				"texto": "Porque o que anda lá fora depois do pôr do sol não bate na porta. Só empurra.",
+				"opcoes": [
+					{
+						"texto": "Vou tomar cuidado.",
+						"acao": "fechar"
+					},
+					{
+						"texto": "Voltar.",
+						"ir": "saudacao"
+					}
+				]
+			},
+			"pos_descoberta": {
+				"texto": "Minha avó dizia que os cristais eram tampa, não escudo. Riam dela.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			},
+			"pos_vharkul": {
+				"texto": "As galinhas voltaram a botar. É o que eu sei medir.",
+				"opcoes": [
+					{
+						"texto": "Entendi.",
+						"acao": "fechar"
+					}
+				]
+			}
+		}
+	}
+}
