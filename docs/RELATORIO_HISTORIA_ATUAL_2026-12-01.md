@@ -128,3 +128,6 @@ A expansão precisa adicionar *região + povo + conflitos + inimigos + chefes + 
 Criar **um roteiro jogável completo** do prólogo até o rapto, com cena a cena, falas, objetivos, NPCs e bosses. Em paralelo, prototipar trio e troca de controle em Godot sem destruir o sistema existente. Depois construir **Faelynn -> Arena -> Gorô -> Rokk -> Varnek** como primeiro grande arco que prova conexão de história, identidade de personagem e gameplay. Conservar novas ideias de Mira em revisão até o criador aprovar.
 
 **Esta documentação registra o estado de 2026-12-01 e não modifica a Bíblia V4.**
+
+## Complemento de produção 3D (02/12/2026)
+A história exige produção de modelos 3D inéditos; não bastam fichas narrativas. O método, custos a validar, fichas por personagem e critérios de rig/animação/integração estão em [PIPELINE_GERACAO_MODELOS_3D_V1.md](PIPELINE_GERACAO_MODELOS_3D_V1.md). É uma especificação, não modelos já produzidos.

@@ -1,3 +1,5 @@
+> **Geração dos modelos:** [Pipeline de geração 3D](docs/PIPELINE_GERACAO_MODELOS_3D_V1.md). Inclui Meshy/alternativas, rig, animação, Blender, importação Godot, orçamento e prioridades, com status real de ferramentas no Windows.
+
 <!-- INÍCIO: DIREÇÃO NARRATIVA V4 -->
 > **Planejamento vigente (não confundir com gameplay existente):** [Bíblia de Lore V4](docs/LORE_COMPLETA_V4.md) · [Matriz de sagas, inimigos e chefes](docs/MATRIZ_SAGAS_INIMIGOS_V1.md) · [Combate em trio e troca de personagem](docs/SISTEMA_COMBATE_TRIO_E_TROCA_V1.md). Os nove são a **primeira leva** de companheiros; o mundo e o elenco poderão expandir. Rubro + até dois aliados no campo, com futura troca de controle entre os três. A V3 é histórica e não define mais o limite do elenco nem o design de Braska.
 
